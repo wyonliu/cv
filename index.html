@@ -1,678 +1,121 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="刘怀洋，北大计算机本硕、技术型创始人。面向大厂、头部模型与游戏公司的独立创新，探索个人共生智能体、AI原生社交互娱与开放发行网络。">
-<title>刘怀洋｜Wyon Liu · CV</title><style>
-    /* ── Reset ─────────────────────────────────────── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { font-size: 16px; }
-    body {
-      font-family: 'Noto Sans SC', 'Inter', -apple-system, sans-serif;
-      background: #fff;
-      color: #1c1c1c;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    /* ── Page ───────────────────────────────────────── */
-    .page {
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 3.5rem 2.5rem 5rem;
-    }
-    @media (max-width: 600px) {
-      .page { padding: 2.5rem 1.5rem 4rem; }
-    }
-
-    /* ── Hero ───────────────────────────────────────── */
-    #hero {
-      padding-bottom: 1.75rem;
-      margin-bottom: 0;
-      border-bottom: 1px solid #e2e2e2;
-    }
-    #hero h1 {
-      font-size: 1.6rem;
-      font-weight: 400;
-      letter-spacing: -0.025em;
-      line-height: 1.15;
-      margin-bottom: 0.45rem;
-    }
-    #hero .tagline {
-      font-size: 0.66rem;
-      font-weight: 400;
-      text-transform: uppercase;
-      letter-spacing: 0.11em;
-      color: #aaa;
-      margin-bottom: 0.7rem;
-    }
-    #hero .contact {
-      font-size: 0.76rem;
-      color: #aaa;
-      line-height: 1.75;
-    }
-    #hero .contact a { color: #aaa; text-decoration: none; border-bottom: 1px solid #e0e0e0; }
-    #hero .contact a:hover { color: #555; border-color: #999; }
-
-    /* ── Body content ───────────────────────────────── */
-    #content { padding-top: 0; }
-
-    /* Part I / Part II — section dividers */
-    #content h1 {
-      font-size: 0.6rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: #ccc;
-      margin: 2.25rem 0 1.25rem;
-      padding-top: 2rem;
-      border-top: 1px solid #f0f0f0;
-    }
-    #content h1:first-child {
-      padding-top: 1.1rem;
-      border-top: none;
-    }
-
-    /* Job / Role entry header */
-    #content h2 {
-      font-size: 0.9rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      margin: 1.85rem 0 0.4rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-    #content h2 .role { color: #222; flex: 1; }
-    #content h2 .date {
-      font-size: 0.72rem;
-      font-weight: 400;
-      color: #bbb;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    /* Sub-project header */
-    #content h3 {
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin: 1.35rem 0 0.3rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-    }
-    #content h3 .proj-title { color: #444; flex: 1; }
-    #content h3 .proj-date {
-      font-size: 0.68rem;
-      font-weight: 400;
-      color: #c0c0c0;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    /* h4 */
-    #content h4 {
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: #666;
-      margin: 1rem 0 0.25rem;
-    }
-
-    /* Paragraph */
-    #content p {
-      font-size: 0.84rem;
-      color: #555;
-      margin-bottom: 0.45rem;
-      line-height: 1.78;
-    }
-
-    /* Bold */
-    #content strong { color: #1c1c1c; font-weight: 600; }
-
-    /* Lists */
-    #content ul {
-      list-style: none;
-      margin: 0.3rem 0 0.8rem 0;
-    }
-    #content li {
-      position: relative;
-      font-size: 0.815rem;
-      color: #575757;
-      line-height: 1.75;
-      padding-left: 1rem;
-      margin-bottom: 0.18rem;
-    }
-    #content li::before {
-      content: '–';
-      position: absolute;
-      left: 0;
-      color: #d8d8d8;
-      font-weight: 300;
-    }
-    #content li strong { color: #1c1c1c; }
-
-    /* Tables */
-    #content table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 0.5rem 0 0.9rem;
-      font-size: 0.815rem;
-    }
-    #content thead { display: none; }
-    #content td {
-      padding: 0.38rem 1rem 0.38rem 0;
-      vertical-align: top;
-      border-bottom: 1px solid #f4f4f4;
-      color: #575757;
-      line-height: 1.65;
-    }
-    #content td:first-child {
-      font-weight: 400;
-      color: #999;
-      white-space: nowrap;
-      width: 1%;
-      padding-right: 1.5rem;
-    }
-    #content tr:last-child td { border-bottom: none; }
-
-    /* Code blocks */
-    #content pre {
-      font-family: 'JetBrains Mono', 'SF Mono', monospace;
-      font-size: 0.76rem;
-      background: #f8f8f7;
-      border: 1px solid #eeeeed;
-      border-radius: 4px;
-      padding: 0.85rem 1rem;
-      overflow-x: auto;
-      line-height: 1.65;
-      color: #444;
-      margin: 0.6rem 0 1rem;
-    }
-    #content code {
-      font-family: 'JetBrains Mono', 'SF Mono', monospace;
-      font-size: 0.82em;
-      background: #f3f3f2;
-      padding: 0.1em 0.3em;
-      border-radius: 3px;
-      color: #444;
-    }
-    #content pre code { background: none; padding: 0; }
-
-    /* Horizontal rule */
-    #content hr { display: none; }
-
-    /* Italic (timestamp at end) */
-    #content em {
-      font-size: 0.75rem;
-      color: #ccc;
-      font-style: normal;
-    }
-    #content p:has(> em:only-child) {
-      margin-top: 2.5rem;
-      padding-top: 1.75rem;
-      border-top: 1px solid #f0f0ee;
-    }
-
-    /* ── Loading ─────────────────────────────────────── */
-    .loading {
-      display: flex;
-      gap: 5px;
-      align-items: center;
-      padding: 3rem 0;
-    }
-    .dot {
-      width: 4px; height: 4px;
-      background: #ddd;
-      border-radius: 50%;
-      animation: blink 1.2s ease-in-out infinite;
-    }
-    .dot:nth-child(2) { animation-delay: .2s; }
-    .dot:nth-child(3) { animation-delay: .4s; }
-    @keyframes blink {
-      0%, 100% { opacity: .2; } 50% { opacity: 1; }
-    }
-
-    /* ── Print ──────────────────────────────────────── */
-    @media print {
-      @page { size: A4; margin: 1.1cm 1.6cm; }
-      html { font-size: 12px; }
-      body { background: #fff; }
-      .page { max-width: 100%; padding: 0; }
-
-      #hero { padding-bottom: 0.7rem; border-bottom-width: 1px; }
-      #hero h1 { font-size: 1.4rem; margin-bottom: 0.25rem; }
-      #hero .tagline { margin-bottom: 0.35rem; }
-      #hero .contact a { border: none; }
-
-      #content h1 { margin: 0.75rem 0 0.5rem; padding-top: 0.7rem; }
-      #content h1:first-child { padding-top: 0.6rem; }
-      #content h2 { margin: 0.8rem 0 0.2rem; }
-      #content h3 { margin: 0.55rem 0 0.15rem; }
-      #content h4 { margin: 0.45rem 0 0.1rem; }
-      #content p { margin-bottom: 0.2rem; line-height: 1.6; }
-      #content ul { margin: 0.15rem 0 0.35rem; }
-      #content li { margin-bottom: 0.07rem; line-height: 1.6; }
-      #content table { margin: 0.25rem 0 0.45rem; }
-      #content td { padding: 0.22rem 0.75rem 0.22rem 0; line-height: 1.55; }
-      #content pre { padding: 0.4rem 0.65rem; margin: 0.25rem 0 0.45rem; font-size: 0.72rem; }
-      #content p:has(> em:only-child) { margin-top: 0.6rem; padding-top: 0.6rem; }
-
-      h2, h3 { break-after: avoid; }
-      li, tr { break-inside: avoid; }
-      a { color: inherit !important; text-decoration: none !important; border: none !important; }
-    }
-
-/* Preserve the original monochrome, single-column CV design. */
-body {font-family:'Noto Sans SC','PingFang SC','Hiragino Sans GB',-apple-system,sans-serif;}
-.page {max-width:860px;padding:2.8rem 2.5rem 4rem;}
-#hero h1 {font-size:1.85rem;font-weight:500;line-height:1.35;}
-#hero .tagline {font-size:.9rem;color:#333;text-transform:none;letter-spacing:0;font-weight:600;margin:.5rem 0;}
-#hero .contact {color:#777;font-size:.78rem;}
-#hero .contact a {color:#666;}
-#hero {position:relative;padding-bottom:1.1rem;}
-#hero h1 {padding-right:9rem;}
-.download-pdf {position:absolute;right:0;top:.28rem;display:inline-flex;align-items:center;gap:.45rem;min-height:36px;padding:.42rem .72rem;border:1px solid #dce2e6;border-radius:5px;background:#fafbfc;color:#4b5b67;font-size:.74rem;font-weight:600;line-height:1.3;text-decoration:none;transition:background .15s,border-color .15s;}
-.download-pdf:hover {background:#eef2f5;border-color:#9daeb9;}
-.download-pdf:focus-visible {outline:2px solid #59758a;outline-offset:3px;}
-.download-pdf svg {width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
-@media(max-width:600px){#hero h1{padding-right:0;}#hero{padding-top:2.7rem;}#hero .download-pdf{top:0;min-height:32px;font-size:.71rem;padding:.35rem .6rem;}}
-
-.navigation {display:flex;gap:.5rem 1.3rem;flex-wrap:wrap;padding:.85rem 0 .1rem;font-size:.74rem;}
-.navigation a {color:#555;font-weight:600;text-decoration:none;line-height:1.8;}
-.navigation a:hover,.navigation a:focus-visible {color:#111;text-decoration:underline;text-underline-offset:4px;}
-.layer-navigation {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid #eee;margin-top:.55rem;padding-top:.6rem;gap:.35rem .5rem;font-size:.69rem;}
-.layer-navigation a {font-weight:500;white-space:nowrap;}
-.layer-navigation b {font-weight:750;color:#222;margin-right:.28rem;}
-#content h1 {color:#777;font-size:.65rem;margin:2rem 0 1rem;padding-top:1.4rem;}
-#content h1:first-child {margin-top:.35rem;padding-top:.85rem;}
-#content h2 {font-size:1.08rem;margin:1.7rem 0 .55rem;line-height:1.65;}
-#content h3 {font-size:.9rem;line-height:1.6;}
-#content h2 .date,#content h3 .proj-date {color:#777;}
-#content p {font-size:.9rem;line-height:1.8;margin-bottom:.7rem;}
-#content li {font-size:.88rem;line-height:1.8;margin-bottom:.45rem;}
-#content table {font-size:.85rem;}
-#content td {padding:.6rem .8rem .6rem 0;line-height:1.8;border-color:#eee;}
-#content td:first-child {color:#666;padding-right:1.2rem;}
-#content .highlights td {padding-top:.55rem;padding-bottom:.55rem;}
-#content .achievements thead {display:table-header-group;}
-#content .achievements th {text-align:left;color:#777;font-size:.7rem;font-weight:500;padding:.3rem .8rem .5rem 0;border-bottom:1px solid #d9d9d9;}
-#content .achievements td {padding-top:.55rem;padding-bottom:.55rem;vertical-align:middle;}
-#content .achievements td:first-child {width:122px;color:#111;font-size:.92rem;font-variant-numeric:tabular-nums;letter-spacing:-.015em;padding-right:1rem;}
-#content .achievements td:first-child strong {font-weight:700;}
-#content .achievements td:nth-child(2) {width:135px;font-size:.77rem;padding-right:1rem;}
-#content .achievements td:last-child {font-size:.81rem;line-height:1.7;}
-#content a {color:#333;text-underline-offset:3px;overflow-wrap:anywhere;}
-#content .case-link {text-decoration:none;font-weight:600;white-space:nowrap;}
-#content .case-icon {display:inline-block;width:.72rem;height:.72rem;margin-left:.35rem;vertical-align:-.09rem;fill:none;stroke:#89928f;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;}
-#content .case-link:hover,#content .case-link:focus-visible {text-decoration:underline;}
-#content h1,#content h2,#content h3 {scroll-margin-top:1rem;}
-/* Editorial hierarchy: silver mist, fading rules, and quiet typographic contrast. */
-.cv-part {margin-top:3rem;}
-.cv-part:first-child {margin-top:1.7rem;}
-.part-intent + .part-profile {margin-top:2rem;}
-.part-intent .part-heading {padding-top:.58rem;padding-bottom:.58rem;}
-.part-heading {position:relative;display:grid;grid-template-columns:2.55rem 1fr;align-items:center;gap:.8rem;margin:0 -.7rem 1.05rem;padding:.58rem .7rem;border:0;background:linear-gradient(100deg,rgba(225,231,236,.65) 0%,rgba(239,242,245,.54) 37%,rgba(249,250,251,.22) 72%,rgba(255,255,255,0) 100%);}
-.part-heading::before {content:'';position:absolute;top:0;left:0;width:100%;height:1px;background:linear-gradient(90deg,#778995 0%,#c7d0d6 17%,#e9edef 58%,transparent 100%);}
-.part-heading::after {content:'';position:absolute;bottom:0;left:0;width:100%;height:1px;background:linear-gradient(90deg,rgba(167,180,189,.32),rgba(227,232,235,.25) 48%,transparent 85%);}
-.part-number {font-family:Georgia,'Times New Roman',serif;font-size:2.25rem;font-weight:400;line-height:1;color:#8c9aa5;letter-spacing:-.055em;font-variant-numeric:lining-nums;}
-#content .part-kicker {font-size:.54rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;line-height:1.3;color:#71808c;margin:0 0 .15rem;}
-#content .part-heading h1 {display:block;border:0;padding:0;margin:0;font-size:1.08rem;font-weight:600;line-height:1.25;letter-spacing:.025em;text-transform:none;color:#202a32;scroll-margin-top:2rem;}
-.part-titles {min-width:0;}
-#content .part-body > h2,#content .capability-group > h2 {padding:.5rem .8rem;border-left:2px solid #a8b5bf;background:linear-gradient(90deg,rgba(230,235,239,.64) 0%,rgba(243,245,247,.42) 48%,rgba(255,255,255,0) 90%);}
-#content .part-body > h2:first-child {margin-top:0;}
-#content .intent-list {padding:0;margin:.6rem 0 1.15rem;}
-#content .intent-list li {padding-left:0;margin-bottom:.55rem;font-size:.86rem;line-height:1.8;}
-#content .intent-list li::before {display:none;}
-#content .intent-list li > strong:first-child {color:#26343e;}
-#content .credential-summary {border-left:2px solid #c8c8be;padding-left:.9rem;margin:1.1rem 0 1.5rem;font-size:.85rem;line-height:1.8;color:#62645f;}
-#content .part-record .part-body > h2 {border-top:0;padding:.55rem .8rem;margin-top:2.45rem;font-size:1.06rem;}
-#content .part-record .part-body > h2:first-child {border-top:0;padding:.55rem .8rem;margin-top:0;}
-#content .part-system .layer-navigation {margin:0 0 1.7rem;padding:.55rem 0 .8rem;border-top:0;border-bottom:1px solid #e8e8e3;}
-#content .part-system .layer-navigation a {text-decoration:none;color:#606762;}
-#content .part-system .layer-navigation b {color:#26333e;}
-#content h2.level-heading {display:flex;justify-content:flex-start;align-items:center;gap:.85rem;margin:2.25rem 0 .75rem;padding:.55rem .8rem;border-top:0;}
-#content .layer-navigation + h2.level-heading,#content .layer-navigation + .capability-group h2.level-heading {border-top:0;padding:.55rem .8rem;margin-top:0;}
-.level-tag {flex:0 0 2.15rem;width:2.15rem;height:2.15rem;display:flex;align-items:center;justify-content:center;font-size:.69rem;font-weight:600;letter-spacing:.04em;color:#536779;border:0;border-right:1px solid #cbd4db;background:none;}
-.level-copy {display:flex;align-items:baseline;gap:.85rem;min-width:0;flex-wrap:wrap;}
-.level-name {font-size:.97rem;color:#202a32;font-weight:600;}
-.level-subtitle {font-size:.84rem;color:#69716e;font-weight:400;}
-.part-heading:has(h1:target)::before {background:linear-gradient(90deg,#526978 0%,#b9c6cf 22%,#e9edef 58%,transparent 100%);}
-@media(max-width:600px){
- .page{padding:1.8rem 1.2rem 3rem;}
- #hero h1{font-size:1.55rem;}
- #hero .tagline{font-size:.82rem;}
- #hero .contact{font-size:.72rem;overflow-wrap:anywhere;}
- .navigation{gap:.55rem 1rem;font-size:.71rem;}
- .layer-navigation{grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem .8rem;font-size:.71rem;}
- #content h2{gap:.2rem .7rem;}
- #content h2 .role,#content h3 .proj-title{flex-basis:100%;}
- #content p,#content li{font-size:.87rem;}
- #content table{font-size:.81rem;}
- #content td:first-child{white-space:nowrap;min-width:0;padding-right:.65rem;}
- #content .education-table td:last-child{white-space:nowrap;}
- #content td{padding-right:.15rem;overflow-wrap:anywhere;}
- #content .achievements,#content .achievements tbody{display:block;width:100%;}
- #content .achievements thead{display:none;}
- #content .achievements tr{display:grid;grid-template-columns:1fr auto;gap:.15rem .7rem;padding:.65rem 0;border-bottom:1px solid #eee;}
- #content .achievements tr:last-child{border-bottom:none;}
- #content .achievements td{display:block;border:none;padding:0;width:auto;min-width:0;}
- #content .achievements td:first-child{width:auto;padding:0;font-size:.92rem;}
- #content .achievements td:nth-child(2){width:auto;padding:0;font-size:.74rem;align-self:center;}
- #content .achievements td:last-child{grid-column:1/-1;font-size:.82rem;white-space:normal;}
- .cv-part{margin-top:3.1rem;}
- .cv-part:first-child{margin-top:1.55rem;}
- .part-intent + .part-profile{margin-top:2.35rem;}
- .part-heading{grid-template-columns:2.1rem 1fr;gap:.65rem;margin:0 -.25rem 1rem;padding:.6rem .55rem;}
- .part-number{font-size:1.95rem;}
- #content .part-heading h1{font-size:1rem;line-height:1.25;letter-spacing:.015em;}
- #content .part-kicker{font-size:.5rem;letter-spacing:.11em;line-height:1.25;}
- #content .intent-list li{font-size:.84rem;line-height:1.8;}
- #content .credential-summary{font-size:.83rem;padding-left:.75rem;}
- #content .part-record .part-body > h2{font-size:1rem;margin-top:2.1rem;padding:.55rem .65rem;}
- #content .part-body > h2{padding:.5rem .65rem;}
- #content h2.level-heading{gap:.7rem;margin-top:2rem;padding:.55rem .65rem;}
- .level-copy{display:flex;flex-direction:column;gap:.1rem;}
- .level-name{font-size:.93rem;}
- .level-subtitle{font-size:.8rem;line-height:1.5;}
-}
-/* A4 print edition prioritizes reading comfort and intact content. */
-@page {
- size:A4;
- margin:12mm 14mm 15mm;
- @bottom-left {content:"刘怀洋 · AI创新业务一号位";font-family:'Hiragino Sans GB',sans-serif;font-size:7.5pt;color:#7a858e;}
- @bottom-right {content:counter(page) " / " counter(pages);font-family:Arial,sans-serif;font-size:7.5pt;color:#7a858e;}
-}
-@media print{
- html{font-size:13.3333px;}
- body{font-family:'Hiragino Sans GB','PingFang SC','Microsoft YaHei',sans-serif;color:#35404a;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
- .page{max-width:none;width:100%;padding:0;margin:0;}
- .navigation,.download-pdf{display:none!important;}
- #hero{padding:0 0 6pt;border-bottom:1px solid #d9dfe3;}
- #hero h1{padding-right:0;font-family:'Hiragino Sans GB',Arial,sans-serif;font-size:18pt;font-weight:500;line-height:1.3;margin:0 0 5pt;}
- #hero .tagline{font-size:9.6pt;font-weight:500;margin:0 0 4pt;}
- #hero .contact{font-size:8pt;line-height:1.55;color:#75808a;}
- #hero .contact a{color:inherit;border:0;}
- .cv-part,.cv-part:first-child{margin-top:8pt;}
- .part-intent + .part-profile{margin-top:8pt;}
- .part-heading,.part-intent .part-heading{grid-template-columns:22pt 1fr;gap:8pt;margin:0 0 6pt;padding:3pt 7pt;break-inside:avoid;break-after:avoid;background:linear-gradient(90deg,#eff3f5,transparent 85%);}
- .part-number{font-size:20pt;color:#899ba7;}
- #content .part-kicker{font-family:Arial,sans-serif;font-size:5.8pt;line-height:1.3;letter-spacing:.12em;margin:0 0 2pt;}
- #content .part-heading h1{font-size:11.3pt;font-weight:600;line-height:1.3;letter-spacing:.015em;margin:0;padding:0;}
- #content h2,#content .part-record .part-body > h2{font-size:10.8pt;line-height:1.5;margin:9pt 0 5pt;padding:3pt 6pt;gap:5pt;}
- #content .part-record .part-body > h2:first-child{margin-top:0;padding:4pt 6pt;}
- #content h2 .role{flex-basis:auto;}
- #content h2 .date{font-family:Arial,sans-serif;font-size:8pt;color:#76818a;}
- #content h3{font-size:10.2pt;line-height:1.45;margin:8pt 0 3pt;gap:5pt;}
- #content h3 .proj-date{font-family:Arial,sans-serif;font-size:7.8pt;color:#76818a;}
- #content p{font-size:10pt;line-height:1.45;margin:0 0 5pt;color:#35404a;}
- #content ul{padding-left:0;margin:0 0 6pt;}
- #content li{font-size:10pt;line-height:1.5;margin:0 0 3pt;padding-left:10pt;color:#35404a;}
- #content li::before{color:#bdc8d0;}
- #content strong{font-weight:600;color:#25313b;}
- #content .intent-list{margin:0;}
- #content .intent-list li{font-size:9.6pt;line-height:1.5;margin:0 0 2pt;padding:0;}
- #content table{font-size:9.4pt;line-height:1.5;margin:0 0 7pt;width:100%;}
- #content table td,#content .highlights td,#content .achievements td{padding:3pt 6pt 3pt 0;line-height:1.4;vertical-align:top;}
- #content table td:first-child{padding-right:9pt;}
- #content th,#content .achievements th{font-size:7.8pt;line-height:1.4;font-weight:500;color:#75808a;text-align:left;padding:3pt 5pt 4pt 0;}
- #content .achievements td:first-child{width:69pt;font-size:9.7pt;padding-right:7pt;}
- #content .achievements td:nth-child(2){width:72pt;font-size:8.7pt;padding-right:7pt;}
- #content .achievements td:last-child{font-size:9.3pt;line-height:1.4;}
- #content .case-icon{width:6.5pt;height:6.5pt;margin-left:3pt;stroke:#8e9ba4;}
- #content .highlights{break-inside:avoid;}
- #content .highlights td:first-child{width:88pt;font-size:9pt;}
- #content h2.level-heading,#content .layer-navigation + .capability-group h2.level-heading{margin:9pt 0 5pt;padding:3pt 6pt;gap:8pt;}
- .capability-group,.project-group{break-inside:avoid;}
- .part-education{break-inside:avoid;}
- .level-tag{flex:0 0 20pt;width:20pt;height:22pt;font-size:7.5pt;}
- .level-copy{display:flex;flex-direction:row;align-items:baseline;gap:9pt;}
- .level-name{font-size:10.6pt;}
- .level-subtitle{font-size:9.2pt;line-height:1.4;}
- #content h1,#content h2,#content h3{break-after:avoid;break-inside:avoid;}
- #content li,#content tr{break-inside:avoid;}
- #content p{orphans:2;widows:2;}
- #content .achievements{break-inside:auto;}
- #content .achievements td strong{white-space:nowrap;}
- #content thead{display:table-header-group;}
- #content a{color:inherit;text-decoration:none;}
- /* Curated pagination: projects remain intact, architecture reads as one matrix. */
- .project-group:has(#case-agentic),.project-group:has(#case-arto){break-before:page;}
- .project-group:has(#case-agentic)::before,.project-group:has(#case-arto)::before{display:block;font-size:7.5pt;line-height:1.4;letter-spacing:.04em;color:#82909b;padding-bottom:5pt;margin-bottom:4pt;border-bottom:1px solid #e1e7eb;}
- .project-group:has(#case-agentic)::before{content:"职业经历 · 贝壳找房／XYZ创新中心";}
- .project-group:has(#case-arto)::before{content:"职业经历 · 悉见智能／创始人兼CEO";}
- #content .project-group:has(:is(#case-agentic,#case-artown,#case-seek,#case-glasses)) li{margin-bottom:5pt;}
- #content .project-group:has(:is(#case-agentic,#case-artown,#case-seek,#case-glasses)) h3{margin-top:10pt;margin-bottom:6pt;}
- .part-system{break-before:page;margin-top:0;}
- .part-system .part-heading{margin-bottom:12pt;}
- .capability-group{display:grid;grid-template-columns:76pt minmax(0,1fr);gap:14pt;border-top:1px solid #dce3e7;padding:11pt 0 10pt;}
- #content .capability-group h2.level-heading,#content .layer-navigation + .capability-group h2.level-heading{display:block;margin:0;padding:0;border:0;background:none;line-height:1.4;}
- .capability-group .level-tag{display:block;width:auto;height:auto;border:0;background:none;padding:0;margin:0 0 5pt;color:#8297a7;font-family:Arial,sans-serif;font-size:8pt;line-height:1.2;}
- .capability-group .level-copy{display:block;}
- .capability-group .level-name{display:block;font-size:10.6pt;line-height:1.4;}
- .capability-group .level-subtitle{display:block;font-size:8.4pt;line-height:1.6;margin-top:5pt;color:#78858d;}
- #content .capability-group ul{margin:0;}
- #content .capability-group li{font-size:10pt;line-height:1.5;margin-bottom:4pt;}
- #content .capability-group li:last-child{margin-bottom:0;}
-}
-@media print{#content .part-record p,#content .part-record li{font-size:9.3pt;line-height:1.33;margin-bottom:1.8pt}#content .part-record h3{margin-top:5pt}}
-</style><style>@media print {#content .part-record .print-band-2,#content .part-record .print-band-2 li{font-size:9.73537037037037pt;line-height:1.427074074074074;}#content .part-record .print-band-2 li{margin-bottom:2.6740740740740736pt}#content .part-record .print-band-2 h3{margin-top:5.674074074074074pt} #content .part-record .print-band-3,#content .part-record .print-band-3 li{font-size:10.863888888888889pt;line-height:1.6527777777777777;}#content .part-record .print-band-3 li{margin-bottom:6.777777777777778pt}#content .part-record .print-band-3 h3{margin-top:9.777777777777779pt} #content .part-record .print-band-4,#content .part-record .print-band-4 li{font-size:10.077592592592593pt;line-height:1.4955185185185185;}#content .part-record .print-band-4 li{margin-bottom:3.9185185185185185pt}#content .part-record .print-band-4 h3{margin-top:6.9185185185185185pt} }
-.intus-links{display:flex;flex-wrap:wrap;gap:.3em 1.6em}
-.intus-links span{white-space:nowrap}
-.intus-links a{color:#325772;text-decoration:underline;text-underline-offset:.18em}
-</style></head><body><div class="page">
-<header id="hero"><a class="download-pdf" href="resume.pdf" download="wyonliu_cv_2612.pdf" aria-label="下载刘怀洋简历PDF"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"></path></svg><span>下载PDF</span></a><h1>刘怀洋｜Wyon Liu</h1><p class="tagline">AI创新业务一号位｜前沿技术驱动的产品型创始人</p><p class="contact">138-1182-0678 · <a href="mailto:wyonliu@gmail.com">wyonliu@gmail.com</a> · 微信：wyonwyon<br>北京／上海／香港／海外 · 北京海淀户籍 · 朝阳凤凰人才 · 香港高才</p></header>
-<nav class="navigation" aria-label="简历章节"><a href="#intent">求职意向</a><a href="#profile">个人概览</a><a href="#achievements">核心成就</a><a href="#record">职业经历</a><a href="#education">教育背景</a><a href="#system">能力架构</a></nav>
-<main id="content"><section class="cv-part part-intent" aria-labelledby="intent"><header class="part-heading"><span class="part-number" aria-hidden="true">01</span><div class="part-titles"><p class="part-kicker">Interest &amp; Insight</p><h1 id="intent">求职意向</h1></div></header><div class="part-body">
-<ul class="intent-list">
-<li><strong>意向岗位</strong>：创新BU一号位／创业项目CEO／产研联创</li>
-<li><strong>兴趣方向</strong>：RSI／智能体网络／世界模型／空间智能／MR／AI游戏／AI场景社交</li>
-<li><strong>产品方向</strong>：个人共生智能体、AI原生社交互娱与开放发行网络、MR沉浸式开放世界、AI智能体硬件</li>
-<li><strong>产品内核</strong>：人本模型×世界模型，保护与激发个人创造力，让人们在共同创作和游玩中建立长久的关系</li>
-</ul></div></section><section class="cv-part part-profile" aria-labelledby="profile"><header class="part-heading"><span class="part-number" aria-hidden="true">02</span><div class="part-titles"><p class="part-kicker">Profile</p><h1 id="profile">个人概览</h1></div></header><div class="part-body">
-<p><strong>创业经营与内部创新</strong>：16年技术与产业经历。创办悉见并任CEO，8年间完成<strong>近亿元融资</strong>，组建<strong>百人团队</strong>，实现<strong>数千万元营收</strong>，核心技术与团队并入贝壳。历任贝壳XYZ创新中心负责人、龙湖千丁CTO，管理过<strong>200+产研及AI团队</strong>。</p><p><strong>世界模型×智能体引擎×RSI</strong>：带队打通Sida／Mira空间重建、生成编辑与混合渲染，Artown实现<strong>数十个自主AI角色</strong>的记忆、行为与实时交互。在千丁主导Ome365引擎与进化架构，分离候选改进与独立评测，研究模型、Skill及编排策略的递归优化。</p>
-<p><strong>CV×CG与系统架构</strong>：北大计算机本硕，手写OpenGL游戏渲染引擎，以GPU＋CPU异构并行将三维重建关键算法提速<strong>数万倍</strong>，发表国际顶会论文。独立研发并开源高并发异步消息框架Mampa。</p>
-<p><strong>规模化产品与ToC创新</strong>：MiPush<strong>亿级长连接</strong>、Arto<strong>5万+开发者</strong>、Artown支持<strong>10万+用户同时在线</strong>，多款AI眼镜自主量产。创办深涌灵机（INTUS），以Affection研究为基础，探索个人共生智能体与AI原生社交互娱。</p>
-
-<h2 id="achievements">核心成就｜Achievements</h2>
-<table class="achievements">
-<thead>
-<tr>
-<th>量化成果</th>
-<th>成果领域</th>
-<th>关键突破与落地</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>10万+用户</strong></td>
-<td><a class="case-link" href="#case-artown" aria-label="查看同时在线对应经历">同时在线<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>Artown空间多智能体系统，<strong>数十个自主AI角色</strong>；空间重建、长短期记忆、现场AR与远程VR互通</td>
-</tr>
-<tr>
-<td><strong>100万+人</strong></td>
-<td><a class="case-link" href="#case-seek" aria-label="查看并发MMO对应经历">并发MMO<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>MallRush线上线下同步交互与游戏化AR营销，服务大悦城、万象城、天河城、万达、绿地等</td>
-</tr>
-<tr>
-<td><strong>多款量产</strong></td>
-<td><a class="case-link" href="#case-glasses" aria-label="查看AI／AR眼镜对应经历">AI／AR眼镜<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>X1 Pro、XMAN贯通芯片、光学、算法与量产交付，获CES AR眼镜之星</td>
-</tr>
-<tr>
-<td><strong>数千万级</strong></td>
-<td><a class="case-link" href="#case-xijian" aria-label="查看创业公司收入对应经历">创业公司收入<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>软硬件产品、开发者平台及ToB／ToC商业化；<strong>完成多轮数千万融资、组建百人团队</strong>，核心技术与团队并入上市公司</td>
-</tr>
-<tr>
-<td><strong>10亿+㎡</strong></td>
-<td><a class="case-link" href="#case-arto" aria-label="查看空间地图对应经历">空间地图<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>Arto打通消费级采集—重建—定位—在线推理，积累众包空间地图，服务<strong>100万+AR用户</strong></td>
-</tr>
-<tr>
-<td><strong>5万+</strong></td>
-<td><a class="case-link" href="#case-arto" aria-label="查看开发者平台对应经历">开发者平台<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>Arto将感知、重建与定位封装为开发者服务，覆盖中国、美国、日本、韩国等市场</td>
-</tr>
-<tr>
-<td><strong>100万+小时</strong></td>
-<td><a class="case-link" href="#case-arto" aria-label="查看视频训练数据对应经历">视频训练数据<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>真实场景采集接入空间算法训练，形成视频数据与<strong>10亿+㎡空间地图</strong>两类资产</td>
-</tr>
-<tr>
-<td><strong>亿级</strong></td>
-<td><a class="case-link" href="#case-xiaomi" aria-label="查看长连接服务对应经历">长连接服务<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>MiPush创始成员，从0→1建设小米集团并发量第一的平台级云产品</td>
-</tr>
-<tr>
-<td><strong>数万倍</strong></td>
-<td><a class="case-link" href="#education" aria-label="查看算法性能对应经历">算法性能<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>GPU＋CPU异构并行优化三维重建与渲染关键算法，发表国际顶会论文</td>
-</tr>
-<tr>
-<td><strong>500+</strong></td>
-<td><a class="case-link" href="#case-xijian" aria-label="查看全球客户对应经历">全球客户<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>任天堂、索尼、KDDI、Singtel、保时捷、华为、腾讯、百度等</td>
-</tr>
-<tr>
-<td><strong>10+项领先</strong></td>
-<td><a class="case-link" href="#case-arto" aria-label="查看核心技术指标对应经历">核心技术指标<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>空间智能核心技术指标世界领先，形成数十项核心专利及知识产权</td>
-</tr>
-<tr>
-<td><strong>数十项冠军</strong></td>
-<td><a class="case-link" href="#case-xijian" aria-label="查看技术竞赛与荣誉对应经历">技术竞赛与荣誉<svg class="case-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6.5 9.5 3-3M5.5 10.5l-1 1a2.12 2.12 0 0 1-3-3l3-3a2.12 2.12 0 0 1 3 0m1-1 1-1a2.12 2.12 0 0 1 3 3l-3 3a2.12 2.12 0 0 1-3 0"></path></svg></a></td>
-<td>全球及全国技术竞赛；国务院五部委先锋案例、国家高新技术企业、专精特新</td>
-</tr>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="刘怀洋，AI创新业务负责人，北大计算机本硕。悉见科技创始人兼CEO，曾任贝壳XYZ中心负责人、龙湖千丁CTO。个人智能、世界模型、多智能体、社交互娱。">
+<meta name="theme-color" content="#ffffff"><title>刘怀洋 Wyon Liu｜AI创新业务负责人</title>
+<link rel="canonical" href="https://wyonliu.github.io/cv/">
+<style>:root{--ink:#101f33;--blue:#104fb4;--body:#253851;--rule:#ccd6e3;--soft:#485f7b;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--body);text-rendering:optimizeLegibility}
+*{box-sizing:border-box}body,p,h1,h2,h3{margin:0}body{background:white}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}[id]{scroll-margin-top:78px}b,h1,h2,h3,strong{font-weight:650;color:var(--ink)}main,nav>div,footer{width:min(100% - 68px,1000px);margin:auto}
+nav{position:sticky;top:0;z-index:1;background:#fff;border-bottom:1px solid var(--rule)}nav>div,footer{display:flex;align-items:center;gap:32px;height:58px;font-size:15px}nav .home{color:var(--ink);font-weight:650;margin-right:auto}.download{margin-left:auto;font-weight:650}.mast{padding:38px 0 22px;display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:8px 10px}.mast h1{font-size:40px;line-height:1.2;letter-spacing:.02em}.mast h1 span{font-size:.58em;color:var(--soft);font-weight:450;letter-spacing:0;margin-left:10px}.contact,.background{text-align:right;font-size:15px}.contact{display:flex;gap:20px;justify-content:flex-end;color:var(--blue)}.contact>*{white-space:nowrap}#intent{color:var(--blue);font-size:23px;font-weight:650}.domains{grid-row:2;grid-column:2;text-align:right;font-size:19px;font-weight:600;color:var(--ink)}.background{grid-column:2;grid-row:3}.identity{grid-column:1;grid-row:3;white-space:nowrap;color:var(--soft);font-size:16px}.bio{font-size:17px;line-height:1.8}.metrics{margin-top:22px;padding:20px 0;display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.metrics b{font-size:33px;display:block;color:var(--blue);line-height:1.3;font-variant-numeric:tabular-nums}.metrics small{font-size:.61em;margin-left:2px}.metrics span{display:block;color:var(--soft);font-size:15px}
+.focus{padding:10px 0}.pair{display:grid;grid-template-columns:19% minmax(0,1fr);gap:20px;padding:11px 0;break-inside:avoid}.pair+.pair{border-top:1px solid #e2e8ef}.pair h3,.tiers h3{font-size:18px;line-height:1.5}.focus .pair{grid-template-columns:12% 1fr}.focus .pair+.pair{border:none}.pair h3 span,.tiers h3 span{display:block;font-size:15px;color:var(--blue);font-weight:500;margin-top:2px}
+.title{display:flex;align-items:baseline;gap:15px;padding:19px 0 10px;border-top:1px solid #8096b2;margin-top:18px;break-after:avoid}.title h2{font-size:26px;line-height:1.35}.title span,.title a{color:var(--blue);font-weight:500;font-size:17px}.title a,.title time{margin-left:auto}time{color:var(--soft);font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.career{padding:8px 0}.row{display:grid;grid-template-columns:18% 13% 19% 1fr;align-items:baseline;color:var(--body);padding:8px 0}.row:hover,.metrics a:hover{text-decoration:none}.row:hover b,.metrics a:hover span{color:var(--blue);text-decoration:underline;text-underline-offset:4px}.row b{font-size:17px}.refs{display:flex;justify-content:space-between;gap:10px 15px;flex-wrap:wrap;border-top:1px solid var(--rule);padding:16px 0 8px;font-size:15px}
+.intro{margin:4px 0 8px}.chap{font-size:21px;padding:16px 0 6px;line-height:1.45}table{width:100%;border-collapse:collapse;font-size:15.5px;margin:9px 0}td,th{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--rule)}th{color:var(--soft);font-size:15px}tbody th{font-size:16px;color:var(--blue);width:21%}td:nth-child(2){width:23%;color:var(--ink);font-weight:550}td:last-child{padding-right:0}.model{position:relative}.stack{position:absolute;left:0;top:0;height:100%;width:20%}.tiers{padding-left:23%;display:grid;grid-template-rows:repeat(6,auto);grid-auto-rows:1fr}.tiers article{padding:12px 0}.tiers article+article{border-top:1px solid var(--rule)}.tiers h3 a{color:var(--ink)}.tiers h3 span{display:inline;margin-left:18px;font-size:16px}.tiers h3{margin-bottom:3px}footer{margin:30px auto 0;border-top:1px solid #8096b2}
+@media screen and (min-width:481px),print{.background span+span,.identity span+span{margin-left:1em}}
+@media screen and (max-width:970px){.row{grid-template-columns:21% 15% 21% 1fr}.pair{grid-template-columns:22% 1fr}.mast{grid-template-columns:auto auto}.domains{font-size:16px}.identity{font-size:14px}.contact,.background{font-size:14px}.contact{gap:12px}.metrics span{font-size:14px}.title span{font-size:16px}.pair div p,.tiers p,.bio p{display:inline}}
+@media screen and (max-width:790px){main,nav>div,footer{width:calc(100% - 40px)}nav>div{gap:16px;justify-content:space-between;height:49px;font-size:14px}.home{display:none}.download{margin-left:0}footer{justify-content:space-between}h1{font-size:32px}.mast{padding:24px 0 14px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}.mast h1{font-size:32px}.mast h1 span{margin-left:5px}.contact,.background{text-align:left}.domains{font-weight:550;color:var(--ink);order:0;font-size:16px}.background{order:1}.identity{white-space:normal}.background,.identity{font-size:14px;line-height:1.6;text-wrap:pretty}.identity{order:1}.contact{order:2;flex-wrap:wrap;gap:3px 18px;font-size:14px;margin-top:6px}.background{margin-top:4px}#intent{font-size:20px}.bio{font-size:16px;line-height:1.7}.bio p{display:block}.metrics{grid-template-columns:repeat(6,1fr);gap:16px 0;padding:15px 0;margin-top:16px}.metrics a{grid-column:span 2}.metrics a:nth-child(-n+2){grid-column:span 3}.metrics b{font-size:26px}.metrics span{font-size:13px}.pair,.focus .pair{display:block;padding:13px 0}.pair h3,.tiers h3{display:flex;flex-wrap:wrap;gap:0 12px;align-items:baseline;margin:0 0 5px}.pair h3 span,.tiers h3 span{display:inline;font-size:15px;margin:0}.focus .pair+.pair{border-top:1px solid #e2e8ef}.title{flex-wrap:wrap;gap:5px 12px;margin:13px 0 4px;padding:15px 0 6px}.title h2{font-size:22px}.title span,.title a{font-size:15px}.title time,time{font-size:14px}.title time{margin-left:0}.row{grid-template-columns:auto 1fr auto;gap:3px 10px;padding:10px 0}.row b{grid-area:1/1}.row span{grid-area:1/2;font-size:14px}.row time{grid-area:1/3;font-size:13px}.row p{grid-area:2/1/3/4;font-size:15px}.refs{justify-content:flex-start;gap:8px 20px}.intro{margin-top:8px}.chap{font-size:19px}
+table,tbody{display:block}thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}tr{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;padding:11px 0;border-bottom:1px solid var(--rule)}td,th,td:nth-child(2),tbody th{display:block;width:auto;border:0;padding:0;line-height:1.55}td:nth-child(2){font-size:15px}td:last-child{grid-column:1/-1}.stack{display:none}.tiers{display:block;padding:0}.tiers h3 a{color:var(--blue)}[id]{scroll-margin-top:58px}}
+@media screen and (max-width:480px){main,nav>div,footer{width:calc(100% - 34px)}.contact{gap:4px 10px;font-size:13px}.background,.identity{font-size:clamp(12px,3.25vw,14px);display:flex;flex-wrap:wrap;column-gap:7px}.title span{font-size:14px}.pair,.tiers,.intro{line-height:1.67}.pair h3,.tiers h3{font-size:17px}.row{column-gap:7px}.row time{font-size:12px}.row b{font-size:16px}.row span{font-size:13px}.title time{font-size:13px}.metrics span{font-size:12px}nav>div{gap:5px}.tiers h3 span{font-size:14px}.stack{display:none}.tiers h3{align-items:center}.mini{display:inline-block;width:55px;height:32px;flex:none;align-self:center}.tiers h3 span{flex:1;min-width:125px;text-wrap:balance}.tiers h3 a{white-space:nowrap}}
+@media (min-width:791px),print{.mini{display:none}}
+@media screen and (min-width:481px) and (max-width:790px){.mini{width:68px;height:38px;align-self:center}}
+@media screen and (max-width:375px){.contact{font-size:12px}.domains{font-size:14px}.title h2{font-size:20px}.metrics span{font-size:11px}.tiers h3{gap:5px;font-size:16px}.tiers h3 span{font-size:13px}.mini{width:43px}.row b{font-size:15px}.row span,.row time{font-size:12px}.row{grid-template-columns:auto 1fr auto}.identity,.background{font-size:12px}}
+@page{size:A4;margin:10mm 11mm}
+@media print{*{print-color-adjust:exact}:root{font-size:9.65pt;line-height:1.45}nav,footer{display:none}main{width:auto}.sheet+.sheet{break-before:page}.sheet>.title:first-child{margin:0;border:none;padding-top:0}.mast{padding:0 0 4mm;gap:5px}.domains{font-size:11pt}.mast h1{font-size:25pt}#intent{font-size:15pt}.background,.identity,.contact{font-size:9pt}.bio{font-size:10pt}.metrics{padding:3mm 0}.metrics b{font-size:21pt}.metrics span{font-size:9pt}.title{padding:3mm 0 1mm;margin-top:2.5mm}.title h2{font-size:15pt}.title span,.title a,time,.row b,.refs{font-size:9.5pt}.row{padding:1.8mm 0}.pair{padding:1.2mm 0;gap:2mm;grid-template-columns:20% auto}.pair h3,.tiers h3{font-size:11pt;line-height:1.4}.pair h3 span,.tiers h3 span{font-size:9pt}.pair div p,.tiers p{display:inline}.pair+.pair{border:none}.intro{margin:1mm 0}.focus .pair{padding:3.4mm 0}.overview .row{padding:2.3mm 0}.page3 td,.page3 th{padding:2.1mm 0}.page3 .pair{padding:1.65mm 0}.chap{padding:3mm 0 1mm;font-size:12pt}table,thead th,td,tbody th{font-size:9pt}th,td{padding:1.55mm 0}.tiers article{padding:1.6mm 0}.tiers h3{margin:0}.page2 .pair{padding:1.45mm 0}}
+</style></head><body id="hero">
+<nav aria-label="简历导航"><div><a class="home" href="#hero">刘怀洋</a><a href="#profile">概览</a><a href="#record">履历</a><a href="#case-xijian">创业</a><a href="#education">教育</a><a href="#system">体系</a><a class="download" href="Wyonliu_AI_CV.pdf" download="Wyonliu_AI_CV.pdf">下载PDF</a></div></nav>
+<main id="content"><section id="profile" class="sheet overview">
+<header class="mast"><h1>刘怀洋 <span lang="en">Wyon Liu</span></h1><div class="contact"><span>北京/香港</span><a href="tel:+8613811820678">+86 138 1182 0678</a><a href="mailto:wyonliu@gmail.com">wyonliu@gmail.com</a></div>
+<p id="intent">AI创新业务负责人</p><p class="background"><span>北大计算机本硕</span><span>16年技术与创业经历</span><span>10年以上社交产品经验</span></p>
+<p class="identity"><span>技术型创始人</span><span>用户洞察与AI产品创新</span><span>平台运营与商业化</span></p><p class="domains">个人智能 · 世界模型 · 多智能体 · 社交互娱</p></header>
+<div class="bio">
+<p>创办<strong>悉见科技</strong>并任CEO八年，带领百人团队打造<strong>Arto空间智能地图开发者平台</strong>，企业AI业务收入达千万级。</p>
+<p>被收购后任<strong>贝壳XYZ中心负责人</strong>，带队自研3D重建与生成引擎。后任<strong>龙湖千丁CTO</strong>，管理200余人产研团队。</p>
+</div><div class="metrics" id="achievements">
+<a href="#case-xijian"><b>近亿<small>元</small></b><span>悉见累计融资</span></a>
+<a href="#case-xijian"><b>数千万<small>元</small></b><span>悉见总营收</span></a>
+<a href="#case-xijian"><b>500<small>余家</small></b><span>全球企业客户</span></a>
+<a href="#case-arto"><b>5<small>万+</small></b><span>Arto开发者</span></a>
+<a href="#case-arto"><b>100<small>万+</small></b><span>Arto平台AR用户</span></a>
+</div><div class="focus">
+<div class="pair"><h3><a href="#deep">个人智能</a></h3><div><p>撰写《Affection Is All You Need》，提出<strong>心脑分离的人机共生架构</strong>，让个人记忆跨模型延续。</p><p>以用户反馈驱动<strong>个人智能体自进化</strong>，让当下创作意图优先于历史偏好，避免固化创作风格。</p></div></div>
+<div class="pair"><h3><a href="#case-spatial">世界模型</a></h3><div><p><strong>人本模型识别用户意图，世界模型推演行动后果。</strong>在龙湖以几何与语义约束三维场景生成。</p><p>在贝壳打通实景重建与可控3D生成，让购房者在同一户型内预览、编辑和比较装修方案。</p></div></div>
+<div class="pair"><h3><a href="#case-ome365">多智能体</a></h3><div><p>主导<strong>Ome365企业多智能体网络</strong>，员工分身按授权分派产研任务，业务方验收成果。</p><p>分身与数字员工通过A2A协作，以<strong>Agent Rank</strong>匹配伙伴，研究<strong>递归自我改进（RSI）</strong>。</p></div></div>
+<div class="pair"><h3><a href="#intusplay">社交互娱</a></h3><div><p>从网易八方的内容推荐到Seek的同行匹配，在Artown实现真人与自主AI角色同场互动。</p><p>针对独立游戏冷启动，设计IntusPlay<strong>多人世界运行时</strong>，让好友接力试玩、跨作品组队。</p></div></div>
+</div><div class="title" id="record"><h2>职业经历与教育背景</h2><a href="#system">AI产品创新与技术经营</a></div><div class="career">
+<a class="row" href="#deep"><time>2026.10—至今</time><b>深涌灵机</b><span>创始人</span><p>开源人机情智协议HAAP与<strong>端侧引擎HEART</strong></p></a>
+<a class="row" href="#longhu"><time>2026.04—2026.09</time><b>龙湖集团</b><span>千丁智能CTO</span><p>数十条业务线归并为<strong>两大产品线</strong>，精简3至4个层级</p></a>
+<a class="row" href="#beike"><time>2024.10—2026.04</time><b>贝壳集团</b><span>XYZ中心负责人</span><p><strong>照片级3DGS重建</strong>、混合渲染与城市世界模型</p></a>
+<a class="row" href="#case-xijian"><time>2016.03—2024.09</time><b>悉见科技</b><span>创始人兼CEO</span><p>服务<strong>任天堂、索尼、保时捷</strong>，量产多款AI与AR眼镜</p></a>
+<a class="row" href="#case-xiaomi"><time>2013.04—2015.05</time><b>小米科技</b><span>云架构师</span><p>MiPush创始成员、<strong>主架构师</strong>，支撑亿级长连接</p></a>
+<a class="row" href="#case-netease"><time>2010.10—2013.04</time><b>网易有道</b><span>产研负责人</span><p>主导<strong>网易八方2.0</strong>社交推荐，绩效前10%</p></a>
+<a class="row" href="#education"><time>2004—2011</time><b>北京大学</b><span>计算机学士、硕士</span><p><strong>算法与系统</strong>、异构并行计算、计算机视觉与图形学</p></a>
+</div><div class="refs"><a href="https://www.vrarworld.cn/renwuzhuanfang/2722.html">悉见创始人专访</a><a href="https://affect.im/">Affection论文</a><a href="https://github.com/wyonliu/affect.im">HEART开源引擎</a><a href="https://intus.live/link">IntusLink创作者网络</a><a href="https://intus.live/play/app">体验IntusPlay</a></div></section>
+<section class="sheet page2">
+<div class="title" id="deep"><h2>深涌灵机</h2><span>创始人</span><time>2026.10—至今</time></div>
+<article class="pair"><h3>Affection<span>人机共生架构</span></h3><div><p>针对生成式AI的创意趋同，提出与模型内Attention互补的<strong>模型外Affection机制</strong>。</p><p>端侧引擎<strong>HEART</strong>接入Claude Code与Codex，支持记忆修订、主动介入与授权撤回。</p></div></article>
+<article class="pair"><h3>Intus Pal<span>长期记忆与意图识别</span></h3><div><p>以<strong>个人本体（Personal Ontology）</strong>组织多模态长期记忆，追踪偏好变化与创作意图。</p><p>区分创作灵感与执行指令，由创作者决定哪些想法需要保留、付诸行动或分享。</p></div></article>
+<article class="pair"><h3>IntusLink<span>创作者匹配与协作</span></h3><div><p>从公开讨论和已验收作品识别创作方向与互补能力，在发布招募前推荐合作伙伴。</p><p>通过MCP开放发现与邀请接口，分身以<strong>A2A</strong>协商分工与合作条件，由双方本人确认。</p></div></article>
+<article class="pair" id="intusplay"><h3>IntusPlay<span>AI原生社交与发行</span></h3><div><p>已支持分身分析对局、双人组队和外部作品试玩。将<strong>关键决策点</strong>设计为好友试玩入口。</p><p>规划跨引擎发行与授权改编，作者保留代码和IP，玩家可参与二次创作并按贡献分账。</p></div></article>
+<div class="title" id="longhu"><h2>龙湖集团</h2><span>千丁智能CTO</span><time>2026.04—2026.09</time></div>
+<p class="intro">直管4支AI研发团队共约30人，主导<strong>Ome365企业多智能体协同与自动化平台</strong>，在两条业务线推广。</p>
+<article class="pair" id="case-ome365"><h3>OmeActor<span>多智能体运行时</span></h3><div><p>将米聊的Actor调度机制用于人机协作。<strong>Actor</strong>是员工分身，按本人授权使用个人记忆。</p><p><strong>Staff</strong>是按岗位独立履职的数字员工。<strong>Worker</strong>无状态，在隔离沙箱中完成任务后释放。</p></div></article>
+<article class="pair"><h3>OmeFlow<span>A2A工作流编排</span></h3><div><p>按目标、权限和验收条件编排任务，分身经异步信箱接收任务并调度技能与Worker。</p><p>设计<strong>社区服务供需匹配机制</strong>，平台先与业主分身确认需求，再与供应商智能体协商履约。</p></div></article>
+<article class="pair"><h3>OmeStore<span>企业技能共享与分发</span></h3><div><p>通过SDK将技能、MCP工具与智能体接入员工原有工具，支持跨团队按需调用。</p><p>按项目授权共享工作成果，团队可复用专家方法，无需访问个人记忆。</p></div></article>
+<article class="pair"><h3>OmeRank<span>Agent Rank</span></h3><div><p>借鉴PageRank，用成果复用次数与引用方权重递归计算智能体的<strong>跨团队协作贡献</strong>。</p><p>结合协作评价推荐A2A伙伴，将执行轨迹用于智能体评测与知识蒸馏。</p></div></article>
+<article class="pair"><h3>FlowEval<span>智能体评测与选型</span></h3><div><p>将响应时长与多轮沟通记录纳入<strong>工单分配评测集</strong>，校正仅凭满意度判断服务质量的偏差。</p><p>EvoLoop解耦模型路由与Agent Harness，比较质量、稳定性与单次达标的推理成本。</p></div></article>
+<article class="pair"><h3>RSI与后训练<span>智能体自进化</span></h3><div><p>研究<strong>递归自我改进</strong>，从执行轨迹提炼候选策略，分离改进提案、独立评测与业务验收。</p><p>推进持续预训练（CPT）、监督微调（SFT）与DPO偏好对齐，研究RAG与少步蒸馏。</p></div></article>
+<article class="pair" id="case-spatial"><h3>空间世界模型<span>空间表征与因果推演</span></h3><div><p>主导感知、几何语义建模、物理因果推演与智能体行动四层架构，保持对象跨视角一致。</p><p>以统一标识关联BIM、点云与物联网事件，追踪构件从设计、建成到运营的变化。</p></div></article>
+<p class="intro">面向百余座商业综合体和数十万间公寓的业务需求，以<strong>五级空间智能成熟度</strong>确定研发优先级。</p>
+<div class="title" id="beike"><h2>贝壳集团</h2><span>XYZ中心负责人</span><time>2024.10—2026.04</time></div>
+<p class="intro">负责集团独立创新业务，带领数十人团队研发<strong>BASIC空间智能体系</strong>，核心成员包括多名P9级算法与引擎专家。</p>
+<article class="pair" id="case-basic"><h3>Sida<span>3DGS实景重建</span></h3><div><p>带队自研<strong>3D高斯泼溅（3DGS）</strong>重建管线，贯通消费级影像采集、几何重建与数据修复。</p><p>完成数十项训练优化，从实拍影像自动生成照片级、可自由漫游的三维场景。</p></div></article>
+<article class="pair"><h3>Mira<span>可控3D生成与编辑</span></h3><div><p>解析户型图的尺寸、语义与装配关系，生成局部可编辑的精装方案，支持一键换装。</p><p>自研<strong>3DGS与Mesh混合渲染引擎</strong>，支持云端烘焙、多端交互和同户型方案对比。</p></div></article>
+<article class="pair"><h3>CityWomo<span>城市世界模型</span></h3><div><p>融合三维几何、语义地图与第一视角视频，建立贯通室内、街区与城市的统一空间表征。</p><p><strong>SpatialAgents</strong>将自然语言指令映射到空间对象与可执行动作，支持跨尺度定位与交互。</p></div></article>
+<article class="pair" id="case-agentic"><h3>HomeTour<span>购房与装修决策</span></h3><div><p>设计MR看房产品，购房者可在房源实景中向AI经纪人提问、查看AI设计师生成的方案。</p><p><strong>LiveIn3D</strong>以社区智能体连接邻里和本地服务，探索从低频房产交易延伸至高频居住服务。</p></div></article>
+</section>
+<section class="sheet page3">
+<div class="title" id="case-xijian"><h2>悉见科技</h2><span>创始人兼CEO</span><time>2016.03—2024.09</time></div>
+<table><thead><tr><th>核心成果</th><th>产品与业务</th><th>产品创新与商业应用</th></tr></thead><tbody>
+<tr><th scope="row">2023年实景部署</th><td>Artown多智能体小镇</td><td>数十个自主AI角色与现场AR、远程VR玩家实时对话和互动</td></tr>
+<tr><th scope="row">千万级业务收入</th><td>企业AI商业化</td><td>交付行业大模型与多智能体协作系统，融合空间数据和企业知识库</td></tr>
+<tr><th scope="row">超10亿平方米</th><td>Arto空间智能地图</td><td>手机众包采集实景，云端自动生成支持实时定位的三维地图</td></tr>
+<tr><th scope="row">超100万小时</th><td>多模态训练数据</td><td>将实景视频用于空间感知、三维重建与视觉定位模型训练</td></tr>
+<tr><th scope="row">覆盖中、美、日、韩</th><td>Arto开发者生态</td><td>过半开发者来自独立游戏团队，平台服务KDDI、Singtel等客户</td></tr>
+<tr><th scope="row">街道级3D生成</th><td>C37.ai混合现实</td><td>保时捷“奇幻梦之旅”裸眼全息项目落地上海外滩与广州塔</td></tr>
+<tr><th scope="row">支持百万级并发</th><td>MallRush多人AR游戏</td><td>面向大悦城、万象城、天河城、万达、绿地等提供AR互动营销</td></tr>
+<tr><th scope="row">两代AR眼镜量产</th><td>X1 Pro与XMAN</td><td>服务京东、大金、戴姆勒等客户，应用于物流、巡检与安防</td></tr>
+<tr><th scope="row">30项以上专利</th><td>空间计算与交互</td><td>主持北京市科技计划课题，引擎入选五部门虚拟现实先锋案例</td></tr>
+<tr><th scope="row">数十项赛事冠军</th><td>技术与创业竞赛</td><td>获首届国际虚拟现实技术大赛、中国创业家大赛等总冠军</td></tr>
 </tbody></table>
-</div></section><section class="cv-part part-record" aria-labelledby="record"><header class="part-heading"><span class="part-number" aria-hidden="true">03</span><div class="part-titles"><p class="part-kicker">Track Record</p><h1 id="record">职业经历</h1></div></header><div class="part-body">
-<h2 class="print-band-2"><span class="role">深涌灵机（INTUS）｜创始人</span><span class="date">2026.10—至今</span></h2>
-<p class="print-band-2">聚焦<strong>人本模型×世界模型</strong>的前沿研究与AI原生产品探索，主导人机共生架构、个人智能体与社交互娱平台设计。</p>
-<ul class="print-band-2">
-<li><strong>Affection｜人本智能与人机共进化</strong>　独立撰写《Affection Is All You Need》，提出与模型内Attention互补的模型外Affection机制。通过心脑分离架构、个人本体与递归自进化，研究如何抵御生成式AI的认知趋同，保护和激发人的独特灵感，增进人与人之间的真实连接。研发并开源HAAP协议与端侧HEART引擎。</li>
-<li><strong>Intus Pal｜个人共生智能体</strong>　设计独立于通用大模型的个人记忆与决策系统。融合多模态记忆、偏好演化与意图推理，让分身在切换模型后仍能延续对个人经历与创作意图的理解，由本人掌握记忆、分享与行动权限。</li>
-<li><strong>IntusPlay｜AI原生社交互娱与开放发行网络</strong>　围绕真人、个人分身与原生AI角色共同演化的活世界，设计跨模型作品发行、分身主动试玩与跨作品社交机制。以多智能体和真人组队试玩驱动作品迭代，通过独立评测约束递归自我改进（RSI），按可验证贡献设计排行与分润机制。</li>
-</ul>
-<p class="print-band-2 intus-links"><span>产品概念：<a href="https://intus.live/play/">https://intus.live/play/</a></span> <span>人本之心：<a href="https://affect.im/">https://affect.im/</a></span></p>
-<h2 class="print-band-2"><span class="role">龙湖集团·千丁智能CTO</span><span class="date">2026.04—2026.09</span></h2>
-<p class="print-band-2">集团第二曲线产研一号位与AI创新负责人，管理<strong>200+产研及AI创新团队</strong>；主导<strong>世界模型、智能体引擎与组织自进化</strong>，以空间数据和任务结果驱动模型、产品及协作架构。</p>
-<div class="project-group print-band-2"><h3 id="case-spatial">世界模型与空间智能</h3><ul>
-<li><strong>TeemWomo｜四层隐显融合世界模型</strong>：主导<strong>感知→几何／语义建模→物理因果推演→Agent行动与MR交互</strong>架构设计，以显式状态承载空间记忆，结合生成与推演模型组织状态更新和行动反馈。</li>
-<li><strong>RealNet｜空间状态与数据协议</strong>：设计SOAP，以统一对象主键对齐BIM、3DGS、点云、IoT、视频及行为事件，融合<strong>设计—建成—运营三态</strong>；组织采集、治理、标注与服务接口，供模型训练和Agent查询／行动调用。</li>
-<li><strong>空间智能分级</strong>：以L1—L5划分感知、认知、决策与交互能力，确定技术成熟度及投入顺序；面向集团<strong>100+商业综合体、数十万间公寓、百万户家庭</strong>的业务场景。</li>
-</ul></div>
-<div class="project-group print-band-2"><h3 id="case-ome365">A4S智能体网络与自进化体系</h3><ul>
-<li><strong>Ome365｜分身与智能体引擎</strong>：主导<strong>记忆—反思—执行—养成</strong>架构，以工作对象绑定目标、负责人、权限与验收；消息／任务驱动多Agent协同和劳工调度，任务轨迹与纠正沉淀为记忆和Skill。</li>
-<li><strong>四引擎与能力网络</strong>：OmeActor承载分身，OmeFlow编排协作，<strong>OmeStore沉淀、分发Skill与劳工</strong>，OmeRank沿成果依赖回流贡献；连接个人能力生产、组织复用与结果评价。</li>
-<li><strong>RSI｜改进器与独立验证</strong>：设计<strong>执行轨迹→候选改进→独立评测→受控发布→新任务验证</strong>链路；分离提案、效果认证与业务验收，以质量、可靠性及总成本净收益筛选模型／Skill／编排策略，研究改进机制自身的递归优化。</li>
-<li><strong>TeemDeep｜垂直模型后训练</strong>：推进CPT领域适配、SFT任务训练、DPO／RLHF偏好优化及RAG／蒸馏；以组织知识、任务样本和偏好反馈构建数据链路，结合知识库×智能体平台×AI IDE，覆盖需求拆解、开发与测试。</li>
-</ul></div>
-<h2 class="print-band-2"><span class="role">贝壳找房·XYZ创新中心负责人</span><span class="date">2024.10—2026.04</span></h2>
-<p class="print-band-2">上市公司独立创新业务负责人，管理数十人产研团队，汇聚多名大厂P9级多模态算法与引擎专家；带队构建<strong>采集重建—生成编辑—混合渲染—智能体交互</strong>链路。</p>
-<div class="project-group print-band-2"><h3 id="case-basic">BASIC空间智能底座</h3><ul>
-<li><strong>Sida｜采集与训练一体化</strong>：带队打通消费级采集、几何重建、多轮数据修复与<strong>数十项训练优化</strong>，形成自动化照片级3DGS生产管线，<strong>多项指标超SOTA</strong>。</li>
-<li><strong>Mira｜生成、编辑与混合渲染</strong>：自研空间生成管线与多端3DGS／Mesh引擎，贯通<strong>2D户型→三维重建→语义参数→精装资产→智能组装</strong>，实现云烘焙、一键换装与多端交互。</li>
-<li><strong>CityWomo｜城市世界建模</strong>：推进卫星、街景与第一视角视频对齐，融合重建、语义参数及城市地图，支撑跨尺度感知、定位与智能体行动。</li>
-</ul></div>
-<div class="project-group print-band-3"><h3 id="case-agentic">Agentic创新产品</h3><ul>
-<li><strong>SpatialAgents｜空间智能体引擎</strong>：自然语言×空间感知×3D交互×AIGC，将用户意图映射为空间对象和可执行动作，支撑角色协作与场景生成。</li>
-<li><strong>LiveIn3D｜3D智能体社区</strong>：推进持续角色、邻里关系与高频居住服务的产品设计，以Agent连接真人社交和空间体验。</li>
-<li><strong>HomeTour｜MR交互式决策</strong>：推进看房、装修与小区沉浸体验，将智能体经纪人、设计师和房产专家的问答与方案生成嵌入空间交互。</li>
-<li><strong>DreamHome｜线下AI体验入口</strong>：规划MR沉浸体验中心，探索<strong>AI设计→空间体验→居住服务</strong>转化链路。</li>
-</ul></div>
-<h2 id="case-xijian" class="print-band-3"><span class="role">悉见智能·创始人兼CEO</span><span class="date">2016.03—2024.09</span></h2>
-<p class="print-band-3">创办空间智能与AI交互公司，<strong>完成多轮数千万融资、百人AI×MR团队、数千万级收入</strong>，核心技术与团队并入上市公司。亲自承担战略、融资、产研、客户交付与现金流；团队汇聚谷歌、微软、腾讯、百度、Momenta等背景人才。</p>
-<div class="project-group print-band-3"><h3 id="case-artown"><span class="proj-title">Artown.ai·空间多智能体小镇</span><span class="proj-date">2023—2024</span></h3><ul>
-<li><strong>空间运行架构</strong>：全场景扫描→三维风格化重建→AI剧本→多人实时交互，形成<strong>1∶1虚实映射、现场AR与远程VR互通</strong>的空间多智能体系统。</li>
-<li><strong>角色运行引擎</strong>：打通大模型调用、知识库、长短期记忆与行为调度，支撑<strong>数十个AI角色</strong>自主行动、多轮会话和实时空间交互；2023年起在真实场景部署。</li>
-<li><strong>运行与落地成果</strong>：支持<strong>10万+用户同时在线</strong>；相关项目服务故宫、大运河、颐和园、少林寺等场景，获<strong>国务院五部委先锋案例</strong>、北京市科委重点项目及政府和文旅部门推介。</li>
-</ul></div>
-<div class="project-group print-band-3"><h3 id="case-seek"><span class="proj-title">Seek App与MallRush商业平台</span><span class="proj-date">2017—2023</span></h3><ul>
-<li><strong>Seek｜探索驱动的场景社交</strong>：以AR CityWalk／AI导游组织发现，智能匹配连接同行者，PUGC／AIGC承接经历创作，贯通<strong>内容发现→真人连接→共同探索→创作分享</strong>。</li>
-<li><strong>MallRush｜打通现场与线上商业互动</strong>：构建游戏化AR营销平台，实现<strong>100万+人并发MMO</strong>，服务大悦城、万象城、天河城、万达、绿地等商业场景。</li>
-<li><strong>商业成果</strong>：为企业客户交付垂直模型与多智能体协作方案，接通智能体客服、空间数据与企业知识库，取得<strong>千万级ToB收入</strong>。</li>
-</ul></div>
-<div class="project-group print-band-3"><h3 id="case-glasses"><span class="proj-title">X1 Pro／XMAN系列AI眼镜</span><span class="proj-date">2016—2019</span></h3><ul>
-<li><strong>软硬件一体研发</strong>：贯通场景定义→芯片选型→光学设计→算法优化→量产管控，完成AI眼镜与AR一体机自主研发，产品落地文旅、安防、巡检与物流。</li>
-<li><strong>量产与商业成果</strong>：<strong>X1 Pro、XMAN等多款产品量产</strong>，服务京东、大金、戴姆勒等客户，获<strong>CES AR眼镜之星</strong>及公安部等资质认证。</li>
-<li><strong>产品方法</strong>：提出<strong>AI硬件四象限</strong>，以感知来源“人／环境”×服务对象“人／环境”区分产品机会，反推传感入口、计算架构与交互形态。</li>
-</ul></div>
-<div class="project-group print-band-4"><h3 id="case-arto"><span class="proj-title">Arto.world·多模态空间计算平台</span><span class="proj-date">2019—2024</span></h3><ul>
-<li><strong>平台架构</strong>：深度学习流水线×多模态感知×超大规模重建×异构并行，打通<strong>消费级采集—重建—定位—在线推理自动化</strong>；全球自适应部署，将空间算法封装为开发者服务。</li>
-<li><strong>平台与数据成果</strong>：<strong>5万+开发者、10亿+㎡众包空间地图、100万+AR用户、100万+小时视频训练数据</strong>，开发者覆盖中国、美国、日本、韩国等市场。</li>
-<li><strong>技术与商业成果</strong>：<strong>10+项核心技术指标世界领先</strong>，服务KDDI、任天堂、索尼、Singtel、保时捷、华为、腾讯、百度等客户。</li>
-</ul></div>
-<div class="project-group print-band-4"><h3 id="case-c37"><span class="proj-title">C37.ai·3D AIGC工作室</span><span class="proj-date">2022—2024</span></h3><ul>
-<li><strong>生成式美术工程</strong>：多模态模型微调×视频时空压缩×DiT×3D AIGC，贯通生成式内容生产与城市实景呈现。</li>
-<li><strong>商业交付</strong>：完成城市街道级3D AIGC＋MR裸眼全息产品“<strong>保时捷·奇幻梦之旅</strong>”，落地<strong>上海外滩、广州塔</strong>。</li>
-</ul></div>
-<h2 class="print-band-4"><span class="role">送姜科技·联合创始人兼CTO</span><span class="date">2015.05—2015.12</span></h2>
-<p class="print-band-4">清华xLab孵化创业项目，获天使轮、Pre-A轮及数千万元A轮融资。负责校园生活服务产品研发，产品落地多城市高校。</p>
-<h2 id="case-xiaomi" class="print-band-4"><span class="role">小米科技·云架构师</span><span class="date">2013.04—2015.05</span></h2>
-<ul class="print-band-4">
-<li><strong>MiPush｜亿级连接与消息推送</strong>：创始成员，从0→1建设支撑<strong>亿级长连接</strong>的平台级云产品，成为<strong>小米集团并发量第一</strong>的消息平台。</li>
-<li><strong>Mampa｜异步消息框架</strong>：独立研发并开源高并发异步消息处理框架，应用于<strong>米推、米聊、米云、米信</strong>四类业务。</li>
-<li><strong>JerryMice｜集群自动化部署</strong>：改造Redis、Kafka、ZooKeeper等组件，编写海量在线集群管理与自动化部署平台。</li>
-</ul>
-<h2 id="case-netease" class="print-band-4"><span class="role">网易有道·产研负责人</span><span class="date">2010.10—2013.04</span></h2>
-<ul class="print-band-4">
-<li><strong>网易八方</strong>：负责早期LBS图片社交产品的系统架构与技术算法，基于真实位置和图像内容组织社交发现。</li>
-<li><strong>个性化推荐</strong>：结合协同过滤、图结构、深度学习与实时会话多路融合，以行为、偏好和会话上下文驱动信息分发。</li>
-<li><strong>图像与视觉产品</strong>：一周完成20+种图像滤镜算法并开源，成为多款App算法来源；研发“拍图识菜”，以视觉识别支持营养与卡路里计算。</li>
-<li><strong>绩效Top10%</strong>。</li>
-</ul></div></section><section class="cv-part part-education" aria-labelledby="education"><header class="part-heading"><span class="part-number" aria-hidden="true">04</span><div class="part-titles"><p class="part-kicker">Education &amp; Foundations</p><h1 id="education">教育背景</h1></div></header><div class="part-body">
-<h2>北京大学计算机本硕</h2>
-<table class="education-table">
-<thead>
-<tr>
-<th>学位</th>
-<th>学校与方向</th>
-<th>时间</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>硕士·保送</strong></td>
-<td>北京大学｜计算机视觉、三维重建与图形学</td>
-<td>2008—2011</td>
-</tr>
-<tr>
-<td><strong>学士·统招</strong></td>
-<td>北京大学｜计算机科学与技术</td>
-<td>2004—2008</td>
-</tr>
-</tbody></table>
-<ul>
-<li><strong>底层算法与并行计算</strong>：早期开展GPU＋CPU异构并行研发，优化三维重建与渲染关键算法，性能提升数万倍，发表国际顶会论文。</li>
-<li><strong>引擎与工程</strong>：本科期间以OpenGL编写游戏渲染引擎，撰写《开源游戏编程指南引擎篇》，积累数千名高阶读者。</li>
-<li><strong>科研与交流</strong>：参与多项国家科学基金项目，曾赴斯坦福大学、香港科技大学、特拉维夫大学研学交流；硕士后选择进入产业。</li>
-</ul></div></section><section class="cv-part part-system" aria-labelledby="system"><header class="part-heading"><span class="part-number" aria-hidden="true">05</span><div class="part-titles"><p class="part-kicker">Architecture &amp; Evidence</p><h1 id="system">能力架构</h1></div></header><div class="part-body"><nav class="navigation layer-navigation" aria-label="L0至L5能力索引"><a href="#foundation"><b>L0</b>底层素养</a><a href="#platform"><b>L1</b>平台架构</a><a href="#model"><b>L2</b>模型工程</a><a href="#enterprise"><b>L3</b>智能进化</a><a href="#interaction"><b>L4</b>人机交互</a><a href="#life"><b>L5</b>生活智能</a></nav>
-<div class="capability-group"><h2 id="foundation" class="level-heading"><span class="level-tag">L0</span><span class="level-copy"><span class="level-name">底层素养</span><span class="level-subtitle">科班根基与经营闭环</span></span></h2><ul>
-<li><strong>一线工程</strong>：北大CV×CG，手写游戏／渲染引擎、独立研发Mampa，异构并行优化<strong>数万倍</strong>；技术判断深入算法、运行时与用户体验。</li>
-<li><strong>技术经营</strong>：TCPMF以技术／成本约束产品，再由市场适配检验投入。8年完成<strong>多轮数千万融资、百人团队、数千万级收入与核心技术并入上市公司</strong>；曾管理<strong>200+产研及AI创新团队</strong>，承担路线、组织与交付责任。</li>
-</ul></div>
-<div class="capability-group"><h2 id="platform" class="level-heading"><span class="level-tag">L1</span><span class="level-copy"><span class="level-name">平台架构</span><span class="level-subtitle">端云一体与空间底座</span></span></h2><ul>
-<li><strong>平台实证</strong>：MiPush<strong>亿级长连接</strong>；Arto自动化采集—重建—定位—推理，积累<strong>10亿+㎡地图、5万+开发者</strong>；X1 Pro／XMAN覆盖芯片、光学、算法与多款量产。</li>
-<li><strong>端云取舍</strong>：以实时响应约束端侧感知／渲染，以算力预算配置云端训练／生成；联合评估<strong>时延、带宽、功耗与内存</strong>，确定推理、状态同步与内容加载的边界。</li>
-<li><strong>世界状态</strong>：RealNet以对象主键、时空事件与SOAP接口对齐BIM、3DGS及运营状态；同一空间对象贯穿设计、建成与运行，支撑Agent查询和行动反馈。</li>
-</ul></div>
-<div class="capability-group"><h2 id="model" class="level-heading"><span class="level-tag">L2</span><span class="level-copy"><span class="level-name">模型工程</span><span class="level-subtitle">世界模型与后训练</span></span></h2><ul>
-<li><strong>双向生产管线</strong>：Sida消费级采集→数据修复→3DGS训练，<strong>数十项优化、多项指标超SOTA</strong>；Mira语义参数→资产组装→混合渲染，交付一键换装与多端交互。</li>
-<li><strong>表征与生成取舍</strong>：研究<strong>显式几何／语义维护持久状态，生成模型补充内容与动态</strong>的混合架构；以重访一致性约束记忆，以状态更新和动作反馈约束可控性。</li>
-<li><strong>训练与推理取舍</strong>：TeemDeep推进领域适配、任务训练与偏好优化；研究少步蒸馏，以任务质量、回归可靠性和推理成本选择路线。数据工程实证包括Arto<strong>100万+小时视频训练数据</strong>。</li>
-</ul></div>
-<div class="capability-group"><h2 id="enterprise" class="level-heading"><span class="level-tag">L3</span><span class="level-copy"><span class="level-name">智能进化</span><span class="level-subtitle">智能体引擎与RSI</span></span></h2><ul>
-<li><strong>引擎与协作</strong>：主导Ome365记忆—反思—执行—养成；OmeActor承载分身，OmeFlow编排任务，OmeStore分发Skill／劳工，OmeRank沿成果依赖回流贡献，DID连接跨企业身份。</li>
-<li><strong>递归改进机制</strong>：研究模型、Skill与编排策略的候选生成、独立评测和受控发布；<strong>RSI进一步优化改进机制本身</strong>，在新任务上检验质量、可靠性与总成本净收益。</li>
-<li><strong>结果约束</strong>：工作对象绑定目标、权限、负责人和验收；结果筛选方法，方法复用为能力，贡献回流到协作节点。既有垂直模型与多智能体方案取得<strong>千万级ToB收入</strong>。</li>
-</ul></div>
-<div class="capability-group"><h2 id="interaction" class="level-heading"><span class="level-tag">L4</span><span class="level-copy"><span class="level-name">人机交互</span><span class="level-subtitle">空间交互与持续学习</span></span></h2><ul>
-<li><strong>意图与注意力</strong>：从行为／偏好推荐到SpatialAgents空间交互，以对象、场景和用户意图组织<strong>响应角色、提醒时机与信息呈现</strong>，协调多Agent后台行动与前台体验。</li>
-<li><strong>交互学习闭环</strong>：研究“选择／纠正→行动结果→偏好样本→更新→跨任务验证”的Agent Loop；区分记忆、策略与参数学习，CL同时验证<strong>新经验迁移与旧能力保持</strong>。</li>
-<li><strong>交互实证</strong>：Artown<strong>数十个自主AI角色、10万+用户同时在线、AR／VR互通</strong>，接通长短期记忆、行为调度与空间交互；Seek场景社交与AI眼镜量产覆盖软件、空间和终端。</li>
-</ul></div>
-<div class="capability-group"><h2 id="life" class="level-heading"><span class="level-tag">L5</span><span class="level-copy"><span class="level-name">生活智能</span><span class="level-subtitle">数字生命与A2A网络</span></span></h2><ul>
-<li><strong>产品判断</strong>：以<strong>人本模型×世界模型</strong>连接个人创造与多人互动。Intus Pal帮助人从过往经历中发现创作线索，IntusPlay让共同养成的伙伴与玩家关系跨作品延续。</li>
-<li><strong>A2A关系机制</strong>：数字生命在授权范围内主动探路、交流意愿、协调人与服务；真人确认关键选择，共同经历沉淀关系，反馈改进后续推荐与行动。</li>
-<li><strong>共创与成长机制</strong>：用户创作、发行AI生命、故事与场景，联动为可参与的开放世界；以相处养成、能力复用和内容共创设计长期价值。<strong>Seek社交、Artown多角色运行、C37生成式交付</strong>提供产品与工程实证。</li>
-</ul></div>
-</div></section></main></div></body></html>
+<h3 class="chap">空间智能平台与商业化</h3>
+<article class="pair"><h3>创业经营<span>全球市场与团队建设</span></h3><div><p>主导产品战略与全球<strong>开发者运营</strong>，亲自拓展<strong>任天堂、索尼、保时捷</strong>等国际大客户。</p><p>引进谷歌、微软、腾讯、百度与Momenta技术骨干，统筹融资、研发、交付和现金流。</p></div></article>
+<article class="pair" id="case-arto"><h3>Arto<span>空间智能开发者平台</span></h3><div><p>开放三维地图、视觉定位与在线推理API，独立团队无需自研引擎即可开发多人AR游戏。</p><p>自研<strong>纯视觉引擎</strong>，以异构并行加速重建，支持全球自适应部署，服务华为、腾讯与百度。</p></div></article>
+<article class="pair"><h3>企业AI<span>行业模型与多智能体</span></h3><div><p>将跨客户复用的能力整合为标准产品，依据<strong>单位交付成本</strong>评估行业定制需求。</p><p>智能客服结合实景空间数据与企业知识库，根据用户所在场所和企业服务规则作答。</p></div></article>
+<h3 class="chap">AI原生互娱、空间社交与智能终端</h3>
+<article class="pair" id="case-artown"><h3>Artown<span>多智能体实时交互</span></h3><div><p>在1∶1重建的实景中，以大模型、知识库、长短期记忆与行为调度驱动<strong>角色自主决策</strong>。</p><p><strong>支持10万人同时在线</strong>。代表作《大运河·燃灯墨韵》。项目覆盖故宫、颐和园、少林寺。</p></div></article>
+<article class="pair" id="case-seek"><h3>Seek<span>社交推荐与内容共创</span></h3><div><p>将<strong>推荐对象从地点扩展到同行者</strong>，按位置、兴趣和出行意愿匹配同伴。</p><p>以AI导览组织城市探索，同行者可将共同经历制作成供其他玩家参与的AR作品。</p></div></article>
+<article class="pair"><h3>MallRush<span>多人在线游戏与营销</span></h3><div><p>将购物中心转化为多人AR游戏地图，依据客流动线和地标设计游戏任务与探索路线。</p><p>在<strong>《商场守护者》</strong>中，通过共享坐标与实时状态同步，让现场与远程玩家同场游戏。</p></div></article>
+<article class="pair" id="case-c37"><h3>C37.ai<span>生成式3D内容</span></h3><div><p>以多模态微调、视频时空压缩与扩散Transformer（DiT）生成3D美术资产与MR内容。</p><p>研究SfM、NeRF与3DGS实景重建，推出《古塔凌云》《山海有灵》等生成式3D作品。</p></div></article>
+<article class="pair" id="case-glasses"><h3>XMAN与X1 Pro<span>AI眼镜定义与量产</span></h3><div><p>提出<strong>AI硬件四象限</strong>，按感知来源与服务对象区分人和环境，反推传感器配置与交互方式。</p><p>以时延和续航约束芯片选型、光学设计与算法优化，带队量产，获<strong>CES AR眼镜之星</strong>。</p></div></article>
+</section>
+<section class="sheet page4">
+<div class="title" id="case-xiaomi"><h2>小米科技</h2><span>云架构师</span><time>2013.04—2015.05</time></div>
+<article class="pair"><h3>MiPush<span>亿级长连接云推送</span></h3><div><p>作为<strong>创始成员与主架构师</strong>，从零建成云推送平台，消息并发量居<strong>小米集团第一</strong>。</p><p>针对移动端重复建连的功耗问题，向第三方开发者开放统一的跨平台实时推送服务。</p></div></article>
+<article class="pair"><h3>米聊<span>高并发即时通信</span></h3><div><p>主导米聊核心架构重构，以有限状态机管理会话状态，用<strong>Actor模型</strong>异步调度消息。</p><p>解耦会话状态与线程调度，使大量会话共享工作线程，降低高并发下的线程开销。</p></div></article>
+<article class="pair"><h3>MAMPA<span>开源异步消息框架</span></h3><div><p>独立研发并开源<strong>高并发异步消息框架</strong>，解决大规模推送中的服务端消息处理与分发瓶颈。</p><p>米推、米聊、米云、米信四项核心业务复用同一套底层消息架构。</p></div></article>
+<article class="pair"><h3>JerryMice<span>分布式集群自动化</span></h3><div><p>与团队设计面向<strong>十亿级同时在线</strong>的分布式系统，改造Redis、Kafka与ZooKeeper。</p><p>参与开发集群管理系统，编写轻量级部署平台JerryMice，实现大规模服务自动部署。</p></div></article>
+<div class="title" id="case-netease"><h2>网易有道</h2><span>移动组后端架构与产研负责人</span><time>2010.10—2013.04</time></div>
+<article class="pair"><h3>网易八方2.0<span>多模态推荐与社交发现</span></h3><div><p>主导LBS图片社交架构与推荐算法，融合位置和图像特征，为用户推荐附近热门内容。</p><p>上线<strong>协同过滤、社交图、深度学习、实时会话</strong>四路推荐，兼顾长期偏好与即时兴趣。</p></div></article>
+<article class="pair"><h3>移动影像<span>计算摄影与图像识别</span></h3><div><p>一周完成<strong>20余种图像滤镜</strong>的效果设计与算法开发，开源后被多款图片社交应用采用。</p><p>推出“拍图识菜”，在移动端识别食物类别，分析营养并估算热量。</p></div></article>
+<div class="title" id="education"><h2>北京大学</h2><span>计算机科学与技术</span><time>2004—2011</time></div>
+<article class="pair"><h3>硕士  2008—2011<span>计算机视觉与图形学</span></h3><div><p>设计CPU与GPU异构并行流水线，加速双目立体视觉的实时三维重建与渲染。</p><p>与东京大学、微软亚洲研究院合作，成果用于国家科学基金项目，发表国际顶会论文。</p></div></article>
+<article class="pair"><h3>学士  2004—2008<span>算法与计算机系统</span></h3><div><p>研习算法设计与计算机体系结构，完成编译与操作系统课程实践、数字逻辑设计实验。</p><p>选修<strong>人工智能、认知神经科学、心理学</strong>、图形学和数字化艺术。本科论文成绩为优。自研OpenGL渲染引擎，开发独立游戏，著《开源游戏编程指南引擎篇》，读者数千人。</p></div></article>
+<div class="title" id="system"><h2>AI产品创新与技术经营</h2><span>L0 — L5</span></div><div class="model"><svg class="stack" role="img" aria-label="从创业经营、平台架构、模型工程、智能进化、交互设计到人机共生" viewBox="0 -26.5 118 318" fill="none" preserveAspectRatio="none"><g id="geometry"><polyline points="4.96,3.00 4.96,52.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="113.04,3.00 113.04,52.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="59.00,20.47 59.00,34.53" stroke="#b6c8dd" stroke-width="0.64" stroke-dasharray="1.6 2.3"/><polyline points="59.00,-17.47 113.04,0.00 59.00,17.47 4.96,0.00 59.00,-17.47" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,2.00 59.00,19.47 4.96,2.00" stroke="#b6c8dd" stroke-width="0.53"/><polyline points="4.96,0.00 4.96,2.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,0.00 113.04,2.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="59.00,17.47 59.00,19.47" stroke="#7795b3" stroke-width="0.57"/><circle cx="59.00" cy="-17.47" r="0.65" fill="#33669f"/><circle cx="113.04" cy="0.00" r="0.65" fill="#33669f"/><circle cx="4.96" cy="0.00" r="0.65" fill="#33669f"/><circle cx="59.00" cy="17.47" r="0.65" fill="#33669f"/><polyline points="59.00,0.00 57.07,-8.11" stroke="#33669f" stroke-width="0.88"/><polyline points="44.52,-9.05 58.03,-12.79 68.65,-8.74" stroke="#7795b3" stroke-width="0.57"/><polyline points="44.52,-9.05 57.07,-8.11" stroke="#7795b3" stroke-width="0.66"/><polyline points="58.03,-12.79 57.07,-8.11" stroke="#7795b3" stroke-width="0.66"/><polyline points="68.65,-8.74 57.07,-8.11" stroke="#7795b3" stroke-width="0.66"/><circle cx="44.52" cy="-9.05" r="1.23" fill="#33669f"/><circle cx="58.03" cy="-12.79" r="1.23" fill="#33669f"/><circle cx="68.65" cy="-8.74" r="1.23" fill="#33669f"/><polyline points="59.00,0.00 86.02,0.00" stroke="#33669f" stroke-width="0.88"/><polyline points="88.91,4.06 100.50,-0.31 87.95,-3.74" stroke="#7795b3" stroke-width="0.57"/><polyline points="88.91,4.06 86.02,0.00" stroke="#7795b3" stroke-width="0.66"/><polyline points="100.50,-0.31 86.02,0.00" stroke="#7795b3" stroke-width="0.66"/><polyline points="87.95,-3.74 86.02,0.00" stroke="#7795b3" stroke-width="0.66"/><circle cx="88.91" cy="4.06" r="1.23" fill="#33669f"/><circle cx="100.50" cy="-0.31" r="1.23" fill="#33669f"/><circle cx="87.95" cy="-3.74" r="1.23" fill="#33669f"/><polyline points="59.00,0.00 59.00,8.74" stroke="#33669f" stroke-width="0.88"/><polyline points="71.55,9.67 58.03,13.42 47.42,9.36" stroke="#7795b3" stroke-width="0.57"/><polyline points="71.55,9.67 59.00,8.74" stroke="#7795b3" stroke-width="0.66"/><polyline points="58.03,13.42 59.00,8.74" stroke="#7795b3" stroke-width="0.66"/><polyline points="47.42,9.36 59.00,8.74" stroke="#7795b3" stroke-width="0.66"/><circle cx="71.55" cy="9.67" r="1.23" fill="#33669f"/><circle cx="58.03" cy="13.42" r="1.23" fill="#33669f"/><circle cx="47.42" cy="9.36" r="1.23" fill="#33669f"/><polyline points="59.00,0.00 31.98,0.00" stroke="#33669f" stroke-width="0.88"/><polyline points="29.09,-4.06 17.51,0.31 30.05,3.74" stroke="#7795b3" stroke-width="0.57"/><polyline points="29.09,-4.06 31.98,0.00" stroke="#7795b3" stroke-width="0.66"/><polyline points="17.51,0.31 31.98,0.00" stroke="#7795b3" stroke-width="0.66"/><polyline points="30.05,3.74 31.98,0.00" stroke="#7795b3" stroke-width="0.66"/><circle cx="29.09" cy="-4.06" r="1.23" fill="#33669f"/><circle cx="17.51" cy="0.31" r="1.23" fill="#33669f"/><circle cx="30.05" cy="3.74" r="1.23" fill="#33669f"/><polyline points="57.07,-8.11 86.02,0.00 59.00,8.74 31.98,0.00 57.07,-8.11" stroke="#33669f" stroke-width="0.68"/><circle cx="57.07" cy="-8.11" r="2.65" fill="#fff"/><circle cx="57.07" cy="-8.11" r="2.06" fill="#0e4fae"/><circle cx="86.02" cy="0.00" r="2.65" fill="#fff"/><circle cx="86.02" cy="0.00" r="2.06" fill="#0e4fae"/><circle cx="59.00" cy="8.74" r="2.65" fill="#fff"/><circle cx="59.00" cy="8.74" r="2.06" fill="#0e4fae"/><circle cx="31.98" cy="0.00" r="2.65" fill="#fff"/><circle cx="31.98" cy="0.00" r="2.06" fill="#0e4fae"/><circle cx="59.00" cy="0.00" r="3.20" fill="#fff"/><circle cx="59.00" cy="0.00" r="2.60" fill="#0e4fae"/><circle cx="59.00" cy="0.00" r="0.95" fill="#fff"/><polyline points="4.96,56.00 4.96,105.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="113.04,56.00 113.04,105.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="59.00,73.47 59.00,87.53" stroke="#b6c8dd" stroke-width="0.64" stroke-dasharray="1.6 2.3"/><polyline points="59.00,35.53 113.04,53.00 59.00,70.47 4.96,53.00 59.00,35.53" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,55.00 59.00,72.47 4.96,55.00" stroke="#b6c8dd" stroke-width="0.53"/><polyline points="4.96,53.00 4.96,55.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,53.00 113.04,55.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="59.00,70.47 59.00,72.47" stroke="#7795b3" stroke-width="0.57"/><circle cx="59.00" cy="35.53" r="0.65" fill="#33669f"/><circle cx="113.04" cy="53.00" r="0.65" fill="#33669f"/><circle cx="4.96" cy="53.00" r="0.65" fill="#33669f"/><circle cx="59.00" cy="70.47" r="0.65" fill="#33669f"/><polyline points="59.00,38.02 12.68,53.00" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="59.00,38.02 105.32,53.00" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="66.72,40.52 20.40,55.50" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="51.28,40.52 97.60,55.50" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="74.44,43.02 28.12,57.99" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="43.56,43.02 89.88,57.99" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="82.16,45.51 35.84,60.49" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="35.84,45.51 82.16,60.49" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="89.88,48.01 43.56,62.98" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="28.12,48.01 74.44,62.98" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="97.60,50.50 51.28,65.48" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="20.40,50.50 66.72,65.48" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="105.32,53.00 59.00,67.98" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="12.68,53.00 59.00,67.98" stroke="#b6c8dd" stroke-width="0.37"/><polyline points="28.12,53.00 35.84,55.50 43.56,53.00 51.28,55.50 59.00,53.00" stroke="#0e4fae" stroke-width="0.86"/><polyline points="28.12,53.00 28.12,47.00" stroke="#33669f" stroke-width="0.95"/><circle cx="28.12" cy="47.00" r="1.94" fill="#0e4fae"/><circle cx="28.12" cy="53.00" r="1.07" fill="#0e4fae"/><polyline points="89.88,53.00 82.16,55.50 74.44,53.00 66.72,55.50 59.00,53.00" stroke="#0e4fae" stroke-width="0.86"/><polyline points="89.88,53.00 89.88,47.00" stroke="#33669f" stroke-width="0.95"/><circle cx="89.88" cy="47.00" r="1.94" fill="#0e4fae"/><circle cx="89.88" cy="53.00" r="1.07" fill="#0e4fae"/><polyline points="59.00,43.02 66.72,45.51 59.00,48.01 66.72,50.50 59.00,53.00" stroke="#0e4fae" stroke-width="0.86"/><polyline points="59.00,43.02 59.00,37.02" stroke="#33669f" stroke-width="0.95"/><circle cx="59.00" cy="37.02" r="1.94" fill="#0e4fae"/><circle cx="59.00" cy="43.02" r="1.07" fill="#0e4fae"/><polyline points="59.00,62.98 66.72,60.49 59.00,57.99 66.72,55.50" stroke="#0e4fae" stroke-width="0.86"/><polyline points="59.00,62.98 59.00,56.98" stroke="#33669f" stroke-width="0.95"/><circle cx="59.00" cy="56.98" r="1.94" fill="#0e4fae"/><circle cx="59.00" cy="62.98" r="1.07" fill="#0e4fae"/><circle cx="59.00" cy="53.00" r="2.30" fill="#0e4fae"/><polyline points="4.96,109.00 4.96,158.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="113.04,109.00 113.04,158.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="59.00,126.47 59.00,140.53" stroke="#b6c8dd" stroke-width="0.64" stroke-dasharray="1.6 2.3"/><polyline points="59.00,88.53 113.04,106.00 59.00,123.47 4.96,106.00 59.00,88.53" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,108.00 59.00,125.47 4.96,108.00" stroke="#b6c8dd" stroke-width="0.53"/><polyline points="4.96,106.00 4.96,108.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,106.00 113.04,108.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="59.00,123.47 59.00,125.47" stroke="#7795b3" stroke-width="0.57"/><circle cx="59.00" cy="88.53" r="0.65" fill="#33669f"/><circle cx="113.04" cy="106.00" r="0.65" fill="#33669f"/><circle cx="4.96" cy="106.00" r="0.65" fill="#33669f"/><circle cx="59.00" cy="123.47" r="0.65" fill="#33669f"/><polyline points="22.33,105.38 42.59,99.52 59.00,97.89 75.41,100.15 95.67,106.62" stroke="#7795b3" stroke-width="0.65"/><circle cx="42.59" cy="99.52" r="1.28" fill="#7795b3"/><circle cx="59.00" cy="97.89" r="1.28" fill="#7795b3"/><circle cx="75.41" cy="100.15" r="1.28" fill="#7795b3"/><polyline points="22.33,105.38 42.59,105.69 59.00,106.00 75.41,106.31 95.67,106.62" stroke="#0e4fae" stroke-width="1.03"/><circle cx="42.59" cy="105.69" r="1.66" fill="#0e4fae"/><circle cx="59.00" cy="106.00" r="1.66" fill="#0e4fae"/><circle cx="75.41" cy="106.31" r="1.66" fill="#0e4fae"/><polyline points="22.33,105.38 42.59,111.85 59.00,114.11 75.41,112.48 95.67,106.62" stroke="#7795b3" stroke-width="0.65"/><circle cx="42.59" cy="111.85" r="1.28" fill="#7795b3"/><circle cx="59.00" cy="114.11" r="1.28" fill="#7795b3"/><circle cx="75.41" cy="112.48" r="1.28" fill="#7795b3"/><polyline points="95.67,106.62 79.27,98.82 59.00,92.27 37.77,99.14 22.33,105.38" stroke="#33669f" stroke-width="0.70" stroke-dasharray="1.6 2.3"/><circle cx="22.33" cy="105.38" r="2.25" fill="#0e4fae"/><circle cx="95.67" cy="106.62" r="2.25" fill="#0e4fae"/><polyline points="4.96,162.00 4.96,211.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="113.04,162.00 113.04,211.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="59.00,179.47 59.00,193.53" stroke="#b6c8dd" stroke-width="0.64" stroke-dasharray="1.6 2.3"/><polyline points="59.00,141.53 113.04,159.00 59.00,176.47 4.96,159.00 59.00,141.53" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,161.00 59.00,178.47 4.96,161.00" stroke="#b6c8dd" stroke-width="0.53"/><polyline points="4.96,159.00 4.96,161.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,159.00 113.04,161.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="59.00,176.47 59.00,178.47" stroke="#7795b3" stroke-width="0.57"/><circle cx="59.00" cy="141.53" r="0.65" fill="#33669f"/><circle cx="113.04" cy="159.00" r="0.65" fill="#33669f"/><circle cx="4.96" cy="159.00" r="0.65" fill="#33669f"/><circle cx="59.00" cy="176.47" r="0.65" fill="#33669f"/><polyline points="59.00,143.12 55.14,144.37 51.28,145.62 47.42,146.85 43.56,148.04 39.70,149.10 35.84,150.09 31.98,151.19 28.12,152.58 24.26,154.10 20.40,155.52 16.54,156.84 12.68,158.10" stroke="#33669f" stroke-width="0.53"/><polyline points="59.00,143.12 62.86,144.37 66.72,145.62 70.58,146.87 74.44,148.10 78.30,149.31 82.16,150.47 86.02,151.60 89.88,152.80 93.74,154.10 97.60,155.46 101.46,156.80 105.32,158.08" stroke="#0e4fae" stroke-width="0.54"/><polyline points="62.86,144.37 59.00,145.62 55.14,146.86 51.28,148.06 47.42,149.07 43.56,149.66 39.70,149.94 35.84,150.68 31.98,152.43 28.12,154.66 24.26,156.56 20.40,158.04 16.54,159.34" stroke="#7795b3" stroke-width="0.53"/><polyline points="55.14,144.37 59.00,145.62 62.86,146.87 66.72,148.10 70.58,149.29 74.44,150.35 78.30,151.20 82.16,151.95 86.02,152.96 89.88,154.45 93.74,156.19 97.60,157.84 101.46,159.28" stroke="#7795b3" stroke-width="0.54"/><polyline points="66.72,145.62 62.86,146.87 59.00,148.10 55.14,149.23 51.28,149.93 47.42,149.68 43.56,148.72 39.70,148.81 35.84,151.22 31.98,154.69 28.12,157.43 24.26,159.22 20.40,160.58" stroke="#7795b3" stroke-width="0.53"/><polyline points="51.28,145.62 55.14,146.86 59.00,148.10 62.86,149.30 66.72,150.38 70.58,151.06 74.44,151.07 78.30,150.78 82.16,151.29 86.02,153.28 89.88,156.07 93.74,158.55 97.60,160.38" stroke="#7795b3" stroke-width="0.54"/><polyline points="70.58,146.87 66.72,148.10 62.86,149.30 59.00,150.35 55.14,150.79 51.28,149.91 47.42,148.04 43.56,147.68 39.70,150.61 35.84,155.02 31.98,158.40 28.12,160.41 24.26,161.82" stroke="#33669f" stroke-width="0.53"/><polyline points="47.42,146.85 51.28,148.06 55.14,149.23 59.00,150.35 62.86,151.25 66.72,151.33 70.58,150.01 74.44,148.00 78.30,147.68 82.16,150.51 86.02,155.03 89.88,158.91 93.74,161.39" stroke="#0e4fae" stroke-width="0.54"/><polyline points="74.44,148.10 70.58,149.29 66.72,150.38 62.86,151.25 59.00,151.61 55.14,150.96 51.28,149.61 47.42,149.63 43.56,152.49 39.70,156.60 35.84,159.75 31.98,161.68 28.12,163.07" stroke="#7795b3" stroke-width="0.53"/><polyline points="43.56,148.04 47.42,149.07 51.28,149.93 55.14,150.79 59.00,151.61 62.86,151.43 66.72,149.15 70.58,145.75 74.44,144.74 78.30,148.28 82.16,154.31 86.02,159.39 89.88,162.43" stroke="#7795b3" stroke-width="0.54"/><polyline points="78.30,149.31 74.44,150.35 70.58,151.06 66.72,151.33 62.86,151.43 59.00,151.63 55.14,152.09 51.28,153.41 47.42,156.02 43.56,159.02 39.70,161.37 35.84,163.00 31.98,164.33" stroke="#7795b3" stroke-width="0.53"/><polyline points="39.70,149.10 43.56,149.66 47.42,149.68 51.28,149.91 55.14,150.96 59.00,151.63 62.86,150.03 66.72,146.92 70.58,145.98 74.44,149.53 78.30,155.55 82.16,160.64 86.02,163.68" stroke="#7795b3" stroke-width="0.54"/><polyline points="82.16,150.47 78.30,151.20 74.44,151.07 70.58,150.01 66.72,149.15 62.86,150.03 59.00,152.72 55.14,155.96 51.28,158.87 47.42,161.17 43.56,162.91 39.70,164.31 35.84,165.58" stroke="#33669f" stroke-width="0.53"/><polyline points="35.84,150.09 39.70,149.94 43.56,148.72 47.42,148.04 51.28,149.61 55.14,152.09 59.00,152.72 62.86,151.52 66.72,151.40 70.58,154.25 74.44,158.77 78.30,162.66 82.16,165.14" stroke="#0e4fae" stroke-width="0.54"/><polyline points="86.02,151.60 82.16,151.95 78.30,150.78 74.44,148.00 70.58,145.75 66.72,146.92 62.86,151.52 59.00,156.73 55.14,160.46 51.28,162.72 47.42,164.27 43.56,165.58 39.70,166.83" stroke="#7795b3" stroke-width="0.53"/><polyline points="31.98,151.19 35.84,150.68 39.70,148.81 43.56,147.68 47.42,149.63 51.28,153.41 55.14,155.96 59.00,156.73 62.86,157.49 66.72,159.51 70.58,162.31 74.44,164.79 78.30,166.62" stroke="#7795b3" stroke-width="0.54"/><polyline points="89.88,152.80 86.02,152.96 82.16,151.29 78.30,147.68 74.44,144.74 70.58,145.98 66.72,151.40 62.86,157.49 59.00,161.67 55.14,164.02 51.28,165.54 47.42,166.83 43.56,168.08" stroke="#7795b3" stroke-width="0.53"/><polyline points="28.12,152.58 31.98,152.43 35.84,151.22 39.70,150.61 43.56,152.49 47.42,156.02 51.28,158.87 55.14,160.46 59.00,161.67 62.86,163.18 66.72,164.93 70.58,166.58 74.44,168.02" stroke="#7795b3" stroke-width="0.54"/><polyline points="93.74,154.10 89.88,154.45 86.02,153.28 82.16,150.51 78.30,148.28 74.44,149.53 70.58,154.25 66.72,159.51 62.86,163.18 59.00,165.33 55.14,166.80 51.28,168.08 47.42,169.33" stroke="#33669f" stroke-width="0.53"/><polyline points="24.26,154.10 28.12,154.66 31.98,154.69 35.84,155.02 39.70,156.60 43.56,159.02 47.42,161.17 51.28,162.72 55.14,164.02 59.00,165.33 62.86,166.69 66.72,168.03 70.58,169.32" stroke="#0e4fae" stroke-width="0.54"/><polyline points="97.60,155.46 93.74,156.19 89.88,156.07 86.02,155.03 82.16,154.31 78.30,155.55 74.44,158.77 70.58,162.31 66.72,164.93 62.86,166.69 59.00,168.06 55.14,169.33 51.28,170.58" stroke="#7795b3" stroke-width="0.53"/><polyline points="20.40,155.52 24.26,156.56 28.12,157.43 31.98,158.40 35.84,159.75 39.70,161.37 43.56,162.91 47.42,164.27 51.28,165.54 55.14,166.80 59.00,168.06 62.86,169.32 66.72,170.58" stroke="#7795b3" stroke-width="0.54"/><polyline points="101.46,156.80 97.60,157.84 93.74,158.55 89.88,158.91 86.02,159.39 82.16,160.64 78.30,162.66 74.44,164.79 70.58,166.58 66.72,168.03 62.86,169.32 59.00,170.58 55.14,171.83" stroke="#7795b3" stroke-width="0.53"/><polyline points="16.54,156.84 20.40,158.04 24.26,159.22 28.12,160.41 31.98,161.68 35.84,163.00 39.70,164.31 43.56,165.58 47.42,166.83 51.28,168.08 55.14,169.33 59.00,170.58 62.86,171.83" stroke="#7795b3" stroke-width="0.54"/><polyline points="105.32,158.08 101.46,159.28 97.60,160.38 93.74,161.39 89.88,162.43 86.02,163.68 82.16,165.14 78.30,166.62 74.44,168.02 70.58,169.32 66.72,170.58 62.86,171.83 59.00,173.08" stroke="#33669f" stroke-width="0.53"/><polyline points="12.68,158.10 16.54,159.34 20.40,160.58 24.26,161.82 28.12,163.07 31.98,164.33 35.84,165.58 39.70,166.83 43.56,168.08 47.42,169.33 51.28,170.58 55.14,171.83 59.00,173.08" stroke="#0e4fae" stroke-width="0.54"/><circle cx="70.58" cy="145.98" r="1.06" fill="#0e4fae"/><circle cx="59.00" cy="152.72" r="1.06" fill="#0e4fae"/><circle cx="43.56" cy="147.68" r="1.06" fill="#0e4fae"/><circle cx="59.00" cy="168.06" r="1.06" fill="#0e4fae"/><circle cx="59.00" cy="148.10" r="1.06" fill="#0e4fae"/><polyline points="4.96,215.00 4.96,264.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="113.04,215.00 113.04,264.00" stroke="#b6c8dd" stroke-width="0.58" stroke-dasharray="1.6 2.3"/><polyline points="59.00,232.47 59.00,246.53" stroke="#b6c8dd" stroke-width="0.64" stroke-dasharray="1.6 2.3"/><polyline points="59.00,194.53 113.04,212.00 59.00,229.47 4.96,212.00 59.00,194.53" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,214.00 59.00,231.47 4.96,214.00" stroke="#b6c8dd" stroke-width="0.53"/><polyline points="4.96,212.00 4.96,214.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,212.00 113.04,214.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="59.00,229.47 59.00,231.47" stroke="#7795b3" stroke-width="0.57"/><circle cx="59.00" cy="194.53" r="0.65" fill="#33669f"/><circle cx="113.04" cy="212.00" r="0.65" fill="#33669f"/><circle cx="4.96" cy="212.00" r="0.65" fill="#33669f"/><circle cx="59.00" cy="229.47" r="0.65" fill="#33669f"/><polyline points="58.03,199.83 45.49,203.89 56.10,207.32" stroke="#33669f" stroke-width="0.70"/><circle cx="58.03" cy="199.83" r="1.72" fill="#0e4fae"/><polyline points="50.31,209.19 34.88,204.20" stroke="#7795b3" stroke-width="0.57"/><polyline points="67.69,209.19 83.12,204.20" stroke="#7795b3" stroke-width="0.57"/><polyline points="54.17,207.94 38.73,202.95" stroke="#7795b3" stroke-width="0.57"/><polyline points="63.83,207.94 79.27,202.95" stroke="#7795b3" stroke-width="0.57"/><polyline points="21.37,211.69 33.91,207.63 44.52,211.06" stroke="#33669f" stroke-width="0.70"/><circle cx="21.37" cy="211.69" r="1.72" fill="#0e4fae"/><polyline points="50.31,209.19 34.88,204.20" stroke="#7795b3" stroke-width="0.57"/><polyline points="67.69,209.19 83.12,204.20" stroke="#7795b3" stroke-width="0.57"/><polyline points="46.45,210.44 31.02,205.45" stroke="#7795b3" stroke-width="0.57"/><polyline points="71.55,210.44 86.98,205.45" stroke="#7795b3" stroke-width="0.57"/><polyline points="96.63,212.31 84.09,216.37 73.47,212.94" stroke="#33669f" stroke-width="0.70"/><circle cx="96.63" cy="212.31" r="1.72" fill="#0e4fae"/><polyline points="67.69,214.81 83.12,219.80" stroke="#7795b3" stroke-width="0.57"/><polyline points="50.31,214.81 34.88,219.80" stroke="#7795b3" stroke-width="0.57"/><polyline points="71.55,213.56 86.98,218.55" stroke="#7795b3" stroke-width="0.57"/><polyline points="46.45,213.56 31.02,218.55" stroke="#7795b3" stroke-width="0.57"/><polyline points="59.97,224.17 72.51,220.11 61.90,216.68" stroke="#33669f" stroke-width="0.70"/><circle cx="59.97" cy="224.17" r="1.72" fill="#0e4fae"/><polyline points="67.69,214.81 83.12,219.80" stroke="#7795b3" stroke-width="0.57"/><polyline points="50.31,214.81 34.88,219.80" stroke="#7795b3" stroke-width="0.57"/><polyline points="63.83,216.06 79.27,221.05" stroke="#7795b3" stroke-width="0.57"/><polyline points="54.17,216.06 38.73,221.05" stroke="#7795b3" stroke-width="0.57"/><polyline points="59.00,200.76 78.30,207.00 59.00,213.24 39.70,207.00 59.00,200.76" stroke="#0e4fae" stroke-width="0.75"/><polyline points="78.30,212.00 59.00,218.24 39.70,212.00" stroke="#7795b3" stroke-width="0.63"/><polyline points="78.30,212.00 78.30,207.00" stroke="#0e4fae" stroke-width="0.64"/><polyline points="59.00,218.24 59.00,213.24" stroke="#0e4fae" stroke-width="0.64"/><polyline points="39.70,212.00 39.70,207.00" stroke="#0e4fae" stroke-width="0.64"/><polyline points="59.00,203.26 70.58,207.00 59.00,210.74 47.42,207.00 59.00,203.26" stroke="#33669f" stroke-width="0.61"/><polyline points="59.00,204.50 66.72,207.00" stroke="#33669f" stroke-width="0.50"/><polyline points="55.14,205.75 62.86,208.25" stroke="#33669f" stroke-width="0.50"/><polyline points="51.28,207.00 59.00,209.50" stroke="#33669f" stroke-width="0.50"/><polyline points="59.00,247.53 113.04,265.00 59.00,282.47 4.96,265.00 59.00,247.53" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,267.00 59.00,284.47 4.96,267.00" stroke="#b6c8dd" stroke-width="0.53"/><polyline points="4.96,265.00 4.96,267.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="113.04,265.00 113.04,267.00" stroke="#7795b3" stroke-width="0.57"/><polyline points="59.00,282.47 59.00,284.47" stroke="#7795b3" stroke-width="0.57"/><circle cx="59.00" cy="247.53" r="0.65" fill="#33669f"/><circle cx="113.04" cy="265.00" r="0.65" fill="#33669f"/><circle cx="4.96" cy="265.00" r="0.65" fill="#33669f"/><circle cx="59.00" cy="282.47" r="0.65" fill="#33669f"/><polyline points="59.00,260.01 51.28,257.51 59.00,255.02" stroke="#33669f" stroke-width="0.77"/><polyline points="63.15,252.86 61.93,253.16 60.52,253.35 59.00,253.41 57.48,253.35 56.07,253.16 54.85,252.86 53.92,252.46 53.33,252.01 53.13,251.52 53.33,251.02 53.92,250.57 54.85,250.17 56.07,249.87 57.48,249.68 59.00,249.62 60.52,249.68 61.93,249.87 63.15,250.17 64.08,250.57 64.67,251.02 64.87,251.52 64.67,252.01 64.08,252.46 63.15,252.86" stroke="#33669f" stroke-width="0.73"/><polyline points="64.87,255.02 64.67,255.51 64.08,255.96 63.15,256.36 61.93,256.66 60.52,256.85 59.00,256.91 57.48,256.85 56.07,256.66 54.85,256.36 53.92,255.96 53.33,255.51 53.13,255.02" stroke="#7795b3" stroke-width="0.61"/><polyline points="64.87,251.52 64.87,255.02" stroke="#33669f" stroke-width="0.53"/><polyline points="53.13,251.52 53.13,255.02" stroke="#33669f" stroke-width="0.53"/><polyline points="43.56,265.00 35.84,262.50 28.12,265.00" stroke="#33669f" stroke-width="0.77"/><polyline points="32.27,262.84 31.05,263.14 29.64,263.33 28.12,263.40 26.60,263.33 25.19,263.14 23.97,262.84 23.04,262.45 22.45,261.99 22.25,261.50 22.45,261.01 23.04,260.55 23.97,260.16 25.19,259.86 26.60,259.67 28.12,259.60 29.64,259.67 31.05,259.86 32.27,260.16 33.20,260.55 33.79,261.01 33.99,261.50 33.79,261.99 33.20,262.45 32.27,262.84" stroke="#33669f" stroke-width="0.73"/><polyline points="33.99,265.00 33.79,265.49 33.20,265.95 32.27,266.34 31.05,266.64 29.64,266.83 28.12,266.90 26.60,266.83 25.19,266.64 23.97,266.34 23.04,265.95 22.45,265.49 22.25,265.00" stroke="#7795b3" stroke-width="0.61"/><polyline points="33.99,261.50 33.99,265.00" stroke="#33669f" stroke-width="0.53"/><polyline points="22.25,261.50 22.25,265.00" stroke="#33669f" stroke-width="0.53"/><polyline points="74.44,265.00 82.16,267.50 89.88,265.00" stroke="#33669f" stroke-width="0.77"/><polyline points="94.03,262.84 92.81,263.14 91.40,263.33 89.88,263.40 88.36,263.33 86.95,263.14 85.73,262.84 84.80,262.45 84.21,261.99 84.01,261.50 84.21,261.01 84.80,260.55 85.73,260.16 86.95,259.86 88.36,259.67 89.88,259.60 91.40,259.67 92.81,259.86 94.03,260.16 94.96,260.55 95.55,261.01 95.75,261.50 95.55,261.99 94.96,262.45 94.03,262.84" stroke="#33669f" stroke-width="0.73"/><polyline points="95.75,265.00 95.55,265.49 94.96,265.95 94.03,266.34 92.81,266.64 91.40,266.83 89.88,266.90 88.36,266.83 86.95,266.64 85.73,266.34 84.80,265.95 84.21,265.49 84.01,265.00" stroke="#7795b3" stroke-width="0.61"/><polyline points="95.75,261.50 95.75,265.00" stroke="#33669f" stroke-width="0.53"/><polyline points="84.01,261.50 84.01,265.00" stroke="#33669f" stroke-width="0.53"/><polyline points="59.00,269.99 66.72,272.49 59.00,274.98" stroke="#33669f" stroke-width="0.77"/><polyline points="63.15,272.83 61.93,273.13 60.52,273.32 59.00,273.38 57.48,273.32 56.07,273.13 54.85,272.83 53.92,272.43 53.33,271.98 53.13,271.48 53.33,270.99 53.92,270.54 54.85,270.14 56.07,269.84 57.48,269.65 59.00,269.59 60.52,269.65 61.93,269.84 63.15,270.14 64.08,270.54 64.67,270.99 64.87,271.48 64.67,271.98 64.08,272.43 63.15,272.83" stroke="#33669f" stroke-width="0.73"/><polyline points="64.87,274.98 64.67,275.48 64.08,275.93 63.15,276.33 61.93,276.63 60.52,276.82 59.00,276.88 57.48,276.82 56.07,276.63 54.85,276.33 53.92,275.93 53.33,275.48 53.13,274.98" stroke="#7795b3" stroke-width="0.61"/><polyline points="64.87,271.48 64.87,274.98" stroke="#33669f" stroke-width="0.53"/><polyline points="53.13,271.48 53.13,274.98" stroke="#33669f" stroke-width="0.53"/><polyline points="59.00,255.32 73.47,260.00 59.00,264.68 44.52,260.00 59.00,255.32" stroke="#0e4fae" stroke-width="0.75"/><polyline points="73.47,265.00 59.00,269.68 44.52,265.00" stroke="#7795b3" stroke-width="0.63"/><polyline points="73.47,265.00 73.47,260.00" stroke="#0e4fae" stroke-width="0.64"/><polyline points="59.00,269.68 59.00,264.68" stroke="#0e4fae" stroke-width="0.64"/><polyline points="44.52,265.00 44.52,260.00" stroke="#0e4fae" stroke-width="0.64"/><polyline points="44.52,263.50 59.00,268.18 73.47,263.50" stroke="#33669f" stroke-width="0.57"/><polyline points="44.52,261.90 59.00,266.58 73.47,261.90" stroke="#33669f" stroke-width="0.57"/><circle cx="59.00" cy="260.00" r="1.40" fill="#0e4fae"/></g></svg><div class="tiers">
+<article id="life"><h3><svg class="mini" aria-hidden="true" viewBox="0 -25 118 50" fill="none"><use href="#geometry"/></svg><a href="#deep">L5　人机共生</a><span>个人智能与多智能体网络</span></h3><p>区分个人偏好与角色行为，由用户限定个人分身的A2A协商权限，保留决策权。</p><p>以双方授权的协作经历匹配同伴，设计跨作品组队与创作者联合发行机制。</p></article>
+<article id="interaction"><h3><svg class="mini" aria-hidden="true" viewBox="0 28 118 50" fill="none"><use href="#geometry"/></svg><a href="#intusplay">L4　交互设计</a><span>世界运行时与多人实时交互</span></h3><p>为无法同时在线的玩家设计异步接力，以状态快照恢复共同进度。</p><p>分离行动提议、因果推演与规则裁决，校验世界版本，保证事件只结算一次。</p></article>
+<article id="enterprise"><h3><svg class="mini" aria-hidden="true" viewBox="0 81 118 50" fill="none"><use href="#geometry"/></svg><a href="#case-ome365">L3　智能进化</a><span>持续学习与递归自我改进（RSI）</span></h3><p>从专家纠正中提炼技能，分别评估记忆修订、策略调整和模型后训练的收益。</p><p>研究用独立评测迭代策略生成器，同等预算下检验新任务迁移与旧能力保持。</p></article>
+<article id="model"><h3><svg class="mini" aria-hidden="true" viewBox="0 134 118 50" fill="none"><use href="#geometry"/></svg><a href="#case-spatial">L2　模型工程</a><span>世界模型与反事实推演</span></h3><p>显式建模几何与语义，生成模型推演动态变化，以重访一致性检验空间记忆。</p><p>从同一状态出发，只改变一名参与者的动作，用规则引擎回放检验因果预测。</p></article>
+<article id="platform"><h3><svg class="mini" aria-hidden="true" viewBox="0 187 118 50" fill="none"><use href="#geometry"/></svg><a href="#case-arto">L1　平台架构</a><span>大规模分布式系统与端云协同</span></h3><p>把消息调度、空间定位和在线推理封装为通用服务，应用团队自主定义交互规则。</p><p>按交互时延、带宽和功耗预算，决定推理位置、状态同步频率与内容加载方式。</p></article>
+<article id="foundation"><h3><svg class="mini" aria-hidden="true" viewBox="0 240 118 50" fill="none"><use href="#geometry"/></svg><a href="#case-xijian">L0　创业经营</a><span>需求洞察、产品定义与组织管理</span></h3><p>识别一线共性需求，按技术、成本、产品与市场匹配度（TCPMF）决定投入。</p><p>成熟业务由产品线负责人经营，亲自带队验证新需求和关键技术的可行性。</p></article>
+</div></div>
+</section>
+</main><footer><a href="#hero">返回顶部</a><a class="download" href="Wyonliu_AI_CV.pdf" download="Wyonliu_AI_CV.pdf">下载PDF</a></footer></body></html>
